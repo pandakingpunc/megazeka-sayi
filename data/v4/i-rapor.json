@@ -1,0 +1,206 @@
+{
+  "kaynak": "i",
+  "bolumler": {
+    "train": {
+      "satir": 18000,
+      "negatif_payi": 0.7167,
+      "sablon": 11057,
+      "kategori": {
+        "bilesik": 248,
+        "buyuk": 83,
+        "kardinal": 524,
+        "karisik": 1340,
+        "negatif_dogal": 12000,
+        "negatif_yazili": 900,
+        "olcu": 1173,
+        "ondalik": 274,
+        "para": 341,
+        "saat": 37,
+        "tarih": 836,
+        "yuzde": 244
+      }
+    },
+    "validation": {
+      "satir": 800,
+      "negatif_payi": 0.7163,
+      "sablon": 552,
+      "kategori": {
+        "bilesik": 12,
+        "kardinal": 13,
+        "karisik": 43,
+        "negatif_dogal": 533,
+        "negatif_yazili": 40,
+        "olcu": 68,
+        "ondalik": 15,
+        "para": 11,
+        "tarih": 40,
+        "yuzde": 25
+      }
+    },
+    "test": {
+      "satir": 800,
+      "negatif_payi": 0.7163,
+      "sablon": 564,
+      "kategori": {
+        "bilesik": 16,
+        "buyuk": 8,
+        "kardinal": 6,
+        "karisik": 36,
+        "negatif_dogal": 533,
+        "negatif_yazili": 40,
+        "olcu": 82,
+        "ondalik": 8,
+        "para": 24,
+        "tarih": 38,
+        "yuzde": 9
+      }
+    }
+  },
+  "train_en_sik_sablon": [
+    [
+      "v4i-karma-161",
+      46
+    ],
+    [
+      "v4i-karma-090",
+      46
+    ],
+    [
+      "v4i-karma-067",
+      46
+    ],
+    [
+      "v4i-karma-053",
+      46
+    ],
+    [
+      "v4i-karma-128",
+      46
+    ]
+  ],
+  "train_en_sik_ilk_sozcuk": [
+    [
+      "bu",
+      639
+    ],
+    [
+      "bir",
+      630
+    ],
+    [
+      "ben",
+      236
+    ],
+    [
+      "ne",
+      216
+    ],
+    [
+      "fakat",
+      212
+    ]
+  ],
+  "train_negatif_payi": 0.7167,
+  "esikler": {
+    "koru_hatasi_sifir": {
+      "deger": 0,
+      "gecti": true
+    },
+    "morfo_hatasi_sifir": {
+      "deger": 0,
+      "gecti": true
+    },
+    "bayt_siniri": {
+      "deger": 0,
+      "gecti": true
+    },
+    "celiski_sifir": {
+      "deger": 0,
+      "gecti": true
+    },
+    "md5_cakisma_sifir": {
+      "deger": 0,
+      "gecti": true
+    },
+    "gram4_cakisma_sifir": {
+      "deger": 0,
+      "gecti": true
+    },
+    "atasozu_gram3_cakisma_sifir": {
+      "deger": 0,
+      "gecti": true
+    },
+    "test_sablon_ayrik": {
+      "deger": 0,
+      "gecti": true
+    },
+    "test_girdi_ayrik": {
+      "deger": 0,
+      "gecti": true
+    },
+    "val_girdi_ayrik": {
+      "deger": 0,
+      "gecti": true
+    },
+    "min_sablon": {
+      "deger": 12173,
+      "esik": 150,
+      "gecti": true
+    },
+    "max_sablon_payi": {
+      "deger": 0.0026,
+      "esik": 0.015,
+      "gecti": true
+    },
+    "max_ilk_sozcuk_payi": {
+      "deger": 0.0355,
+      "esik": 0.06,
+      "gecti": true
+    }
+  },
+  "hepsi_gecti": true,
+  "seed": 4404,
+  "alt_olgular": {
+    "train": {
+      "I1a": 4500,
+      "I1b": 7500,
+      "I2_pozitif": 5100,
+      "I2_idempotent": 900,
+      "I2_toplam": 6000
+    },
+    "validation": {
+      "I1a": 200,
+      "I1b": 333,
+      "I2_pozitif": 227,
+      "I2_idempotent": 40,
+      "I2_toplam": 267
+    },
+    "test": {
+      "I1a": 200,
+      "I1b": 333,
+      "I2_pozitif": 227,
+      "I2_idempotent": 40,
+      "I2_toplam": 267
+    }
+  },
+  "cv_havuz_sayim": {
+    "toplam_cv": 47781,
+    "i1b_aday": 8526,
+    "i1_uygunsuz": 22798,
+    "daha_once_kullanilmis": 10599,
+    "i1a_aday": 3906,
+    "haric_dislandi": 823,
+    "cv_yinelenen": 1129
+  },
+  "i2_sablon_dagilimi": {
+    "train": 142,
+    "validation": 19,
+    "test": 31
+  },
+  "i2_toplam_sablon": 192,
+  "elenenler": {
+    "i2_bayt_asimi": 16,
+    "i2_dislandi": 1934,
+    "i2_yinelenen": 2082
+  }
+}

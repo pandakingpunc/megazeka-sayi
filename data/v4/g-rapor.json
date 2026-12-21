@@ -1,0 +1,217 @@
+{
+  "kaynak": "g",
+  "bolumler": {
+    "test": {
+      "satir": 800,
+      "negatif_payi": 0.75,
+      "sablon": 162,
+      "kategori": {
+        "buyuk": 16,
+        "kardinal": 28,
+        "negatif_es": 164,
+        "negatif_kalip": 436,
+        "olcu": 63,
+        "ondalik": 17,
+        "para": 15,
+        "saat": 13,
+        "sira": 15,
+        "tarih": 14,
+        "yuzde": 19
+      }
+    },
+    "validation": {
+      "satir": 800,
+      "negatif_payi": 0.75,
+      "sablon": 94,
+      "kategori": {
+        "buyuk": 14,
+        "kardinal": 36,
+        "negatif_es": 164,
+        "negatif_kalip": 436,
+        "olcu": 71,
+        "ondalik": 16,
+        "para": 16,
+        "saat": 9,
+        "sira": 17,
+        "tarih": 9,
+        "yuzde": 12
+      }
+    },
+    "train": {
+      "satir": 22000,
+      "negatif_payi": 0.75,
+      "sablon": 672,
+      "kategori": {
+        "buyuk": 129,
+        "kardinal": 1230,
+        "negatif_es": 4500,
+        "negatif_kalip": 12000,
+        "olcu": 1903,
+        "ondalik": 255,
+        "para": 860,
+        "saat": 103,
+        "sira": 146,
+        "tarih": 599,
+        "yuzde": 275
+      }
+    }
+  },
+  "train_en_sik_sablon": [
+    [
+      "v4g-g2-0089",
+      217
+    ],
+    [
+      "v4g-g2-0053",
+      217
+    ],
+    [
+      "v4g-g2-0071",
+      210
+    ],
+    [
+      "v4g-g2-0069",
+      199
+    ],
+    [
+      "v4g-g2-0015",
+      197
+    ]
+  ],
+  "train_en_sik_ilk_sozcuk": [
+    [
+      "bu",
+      862
+    ],
+    [
+      "ben",
+      206
+    ],
+    [
+      "o",
+      206
+    ],
+    [
+      "kısa",
+      204
+    ],
+    [
+      "bir",
+      202
+    ]
+  ],
+  "train_negatif_payi": 0.75,
+  "esikler": {
+    "koru_hatasi_sifir": {
+      "deger": 0,
+      "gecti": true
+    },
+    "morfo_hatasi_sifir": {
+      "deger": 0,
+      "gecti": true
+    },
+    "bayt_siniri": {
+      "deger": 0,
+      "gecti": true
+    },
+    "celiski_sifir": {
+      "deger": 0,
+      "gecti": true
+    },
+    "md5_cakisma_sifir": {
+      "deger": 0,
+      "gecti": true
+    },
+    "gram4_cakisma_sifir": {
+      "deger": 0,
+      "gecti": true
+    },
+    "atasozu_gram3_cakisma_sifir": {
+      "deger": 0,
+      "gecti": true
+    },
+    "test_sablon_ayrik": {
+      "deger": 0,
+      "gecti": true
+    },
+    "test_girdi_ayrik": {
+      "deger": 0,
+      "gecti": true
+    },
+    "val_girdi_ayrik": {
+      "deger": 0,
+      "gecti": true
+    },
+    "min_sablon": {
+      "deger": 928,
+      "esik": 250,
+      "gecti": true
+    },
+    "max_sablon_payi": {
+      "deger": 0.0099,
+      "esik": 0.015,
+      "gecti": true
+    },
+    "max_ilk_sozcuk_payi": {
+      "deger": 0.0392,
+      "esik": 0.06,
+      "gecti": true
+    }
+  },
+  "hepsi_gecti": true,
+  "seed": 4402,
+  "alt_dagilim": {
+    "test": {
+      "G1": 436,
+      "G2": 200,
+      "G3": 164
+    },
+    "validation": {
+      "G1": 436,
+      "G2": 200,
+      "G3": 164
+    },
+    "train": {
+      "G1": 12000,
+      "G2": 5500,
+      "G3": 4500
+    }
+  },
+  "g1_benzersiz_soz": {
+    "toplam_temiz": 691,
+    "train": 505,
+    "validation": 69,
+    "test": 117,
+    "eleme": {
+      "elendi_4gram": 18,
+      "elendi_md5": 6,
+      "elendi_atasozu_3gram": 11
+    }
+  },
+  "sablon_ayrim": {
+    "G1": {
+      "train": 505,
+      "validation": 69,
+      "test": 117
+    },
+    "G2": {
+      "train": 78,
+      "validation": 13,
+      "test": 24
+    },
+    "G3": {
+      "train": 89,
+      "validation": 12,
+      "test": 21
+    }
+  },
+  "elenen_satirlar": {
+    "g1_dislandi": 1,
+    "g1_tekrar": 1717,
+    "g2_dislandi": 354,
+    "g2_koru_uyumsuz": 9,
+    "g2_tekrar": 11537,
+    "g3_dislandi": 11,
+    "g3_tekrar": 10971
+  }
+}

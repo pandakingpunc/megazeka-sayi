@@ -1,0 +1,143 @@
+{
+  "versiyon": "v4",
+  "seed": 4400,
+  "yeni_kaynaklar_arasi_celiski": 0,
+  "bolumler": {
+    "train": {
+      "satir": 242293,
+      "kaynak": {
+        "a": 15923,
+        "b": 9789,
+        "c": 13998,
+        "d": 26656,
+        "e": 6422,
+        "f": 28000,
+        "g": 21988,
+        "h": 32000,
+        "i": 17999,
+        "v1.1": 69518
+      },
+      "kategori": {
+        "aralik": 7489,
+        "bilesik": 2048,
+        "bitisik": 3000,
+        "buyuk": 3323,
+        "eksi": 1154,
+        "kardinal": 20728,
+        "karisik": 20193,
+        "kod": 4523,
+        "negatif_dogal": 28528,
+        "negatif_es": 16490,
+        "negatif_kalip": 41145,
+        "negatif_yazili": 7723,
+        "olcu": 21448,
+        "ondalik": 7285,
+        "para": 14144,
+        "saat": 5964,
+        "saat_deyis": 2500,
+        "sira": 4031,
+        "skor": 2781,
+        "tarih": 7875,
+        "telefon": 4244,
+        "yari": 8941,
+        "yuzde": 6736
+      },
+      "negatif_payi": 0.3938,
+      "max_bayt": 178,
+      "elemeler": {
+        "eski_haric_md5": 10,
+        "eski_morfoloji": 19,
+        "eski_v4_ile_ayni": 104,
+        "yeni_donmus_test_cakismasi": 12,
+        "yinelenen": 1
+      },
+      "cikarilan_toplam": 146
+    },
+    "validation": {
+      "satir": 10054,
+      "kaynak": {
+        "a": 400,
+        "b": 298,
+        "c": 400,
+        "d": 2675,
+        "e": 496,
+        "f": 1000,
+        "g": 800,
+        "h": 1200,
+        "i": 800,
+        "v1.1": 1985
+      },
+      "kategori": {
+        "aralik": 420,
+        "bilesik": 57,
+        "bitisik": 86,
+        "buyuk": 133,
+        "eksi": 24,
+        "kardinal": 866,
+        "karisik": 686,
+        "kod": 168,
+        "negatif_dogal": 1926,
+        "negatif_es": 472,
+        "negatif_kalip": 1834,
+        "negatif_yazili": 309,
+        "olcu": 728,
+        "ondalik": 353,
+        "para": 548,
+        "saat": 229,
+        "saat_deyis": 71,
+        "sira": 141,
+        "skor": 102,
+        "tarih": 270,
+        "telefon": 87,
+        "yari": 269,
+        "yuzde": 275
+      },
+      "negatif_payi": 0.457,
+      "max_bayt": 174,
+      "elemeler": {
+        "eski_morfoloji": 2,
+        "eski_v4_ile_ayni": 9
+      },
+      "cikarilan_toplam": 11
+    },
+    "test-v4": {
+      "satir": 3800,
+      "kaynak": {
+        "f": 1000,
+        "g": 800,
+        "h": 1200,
+        "i": 800
+      },
+      "kategori": {
+        "aralik": 90,
+        "bilesik": 16,
+        "buyuk": 39,
+        "kardinal": 152,
+        "karisik": 585,
+        "kod": 93,
+        "negatif_dogal": 664,
+        "negatif_es": 202,
+        "negatif_kalip": 628,
+        "negatif_yazili": 103,
+        "olcu": 465,
+        "ondalik": 79,
+        "para": 232,
+        "saat": 37,
+        "sira": 74,
+        "skor": 32,
+        "tarih": 74,
+        "yari": 147,
+        "yuzde": 88
+      },
+      "negatif_payi": 0.4203,
+      "max_bayt": 155,
+      "elemeler": {},
+      "cikarilan_toplam": 0
+    }
+  },
+  "sha256": {
+    "train.jsonl": "fce84e541f14d0fb085283ca4c54b69abcd0bd116d461acf6008e427c051f2fc",
+    "validation.jsonl": "4540721a2734ea7ddad987e16560c9d965d34db80aacf5724b967d22113d447f",
+    "test-v4.jsonl": "92293f69fe8f93f029470d673518afcb151cb713d62be9c924e99a8496a7cb4b"
+  }
+}
