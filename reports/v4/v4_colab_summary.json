@@ -1,0 +1,2525 @@
+{
+  "gpu": "NVIDIA L4",
+  "checkpoints": {
+    "best": {
+      "state": {
+        "step": 18000,
+        "best_loss": 0.0013438378940000821,
+        "best_step": 18000,
+        "bad_evaluations": 0,
+        "elapsed_seconds": 9274.897483247001,
+        "examples_processed": 576000
+      },
+      "kucuk_kumeler": {
+        "gercek": {
+          "ham": {
+            "ornek": 279,
+            "kati": 270,
+            "esnek": 272,
+            "kati_pct": 96.77,
+            "esnek_pct": 97.49,
+            "negatif": 163,
+            "yanlis_donusum": 2,
+            "yanlis_donusum_pct": 1.23,
+            "pozitif": 116,
+            "pozitif_dogru": 111
+          },
+          "korumali": {
+            "ornek": 279,
+            "kati": 270,
+            "esnek": 272,
+            "kati_pct": 96.77,
+            "esnek_pct": 97.49,
+            "negatif": 163,
+            "yanlis_donusum": 2,
+            "yanlis_donusum_pct": 1.23,
+            "pozitif": 116,
+            "pozitif_dogru": 111
+          },
+          "koruma_geri_alma": 1,
+          "hatalar": [
+            {
+              "no": 60,
+              "kategori": "atasozu",
+              "girdi": "Yaş yetmiş, iş bitmiş.",
+              "hedef": "Yaş yetmiş, iş bitmiş.",
+              "ham": "Yaş 70, iş bitmiş.",
+              "korumali": "Yaş 70, iş bitmiş.",
+              "uyari": []
+            },
+            {
+              "no": 79,
+              "kategori": "kardinal",
+              "girdi": "Elli sene oluyor herhalde… Babam bu köye yerleştiğinde ben on beş yaşında vardım…",
+              "hedef": "50 sene oluyor herhalde… Babam bu köye yerleştiğinde ben 15 yaşında vardım…",
+              "ham": "Babam bu köye yerleştiğinde ben 15 yaşında vardım…",
+              "korumali": "Elli sene oluyor herhalde… Babam bu köye yerleştiğinde ben 15 yaşında vardım…",
+              "uyari": [
+                "silinen \"Elli sene oluyor herhalde…\" geri alındı"
+              ]
+            },
+            {
+              "no": 113,
+              "kategori": "atasozu",
+              "girdi": "Dervişlik olaydı taç ile hırka, ben de alırdım otuza kırka.",
+              "hedef": "Dervişlik olaydı taç ile hırka, ben de alırdım otuza kırka.",
+              "ham": "Dervişlik olaydı taç ile hırka, ben de alırdım 30'a 40'a.",
+              "korumali": "Dervişlik olaydı taç ile hırka, ben de alırdım 30'a 40'a.",
+              "uyari": []
+            },
+            {
+              "no": 116,
+              "kategori": "kardinal",
+              "girdi": "\"Kırk yaşında adam aklı başında oturmazsa işte böyle olur\" diye başladı.",
+              "hedef": "\"40 yaşında adam aklı başında oturmazsa işte böyle olur\" diye başladı.",
+              "ham": "\"Kırk yaşında adam aklı başında oturmazsa işte böyle olur\" diye başladı.",
+              "korumali": "\"Kırk yaşında adam aklı başında oturmazsa işte böyle olur\" diye başladı.",
+              "uyari": []
+            },
+            {
+              "no": 118,
+              "kategori": "kardinal",
+              "girdi": "Sen bu usulü daha ziyade kırkını geçmiş memurlarla, lise talebesine tatbik edecektin.",
+              "hedef": "Sen bu usulü daha ziyade 40'ını geçmiş memurlarla, lise talebesine tatbik edecektin.",
+              "ham": "Sen bu usulü daha ziyade kırkını geçmiş memurlarla, lise talebesine tatbik edecektin.",
+              "korumali": "Sen bu usulü daha ziyade kırkını geçmiş memurlarla, lise talebesine tatbik edecektin.",
+              "uyari": []
+            },
+            {
+              "no": 122,
+              "kategori": "saat",
+              "girdi": "Saat tam dokuzda, ziyaret günü olmadığı halde, nöbetçi doktordan hastayı görmek müsaadesini aldım.",
+              "hedef": "Saat tam 9'da, ziyaret günü olmadığı halde, nöbetçi doktordan hastayı görmek müsaadesini aldım.",
+              "ham": "Saat tam dokuzda, ziyaret günü olmadığı halde, nöbetçi doktordan hastayı görmek müsaadesini aldım.",
+              "korumali": "Saat tam dokuzda, ziyaret günü olmadığı halde, nöbetçi doktordan hastayı görmek müsaadesini aldım.",
+              "uyari": []
+            },
+            {
+              "no": 159,
+              "kategori": "saat",
+              "girdi": "Saat henüz dörttü.",
+              "hedef": "Saat henüz 4'tü.",
+              "ham": "Saat henüz dörttü.",
+              "korumali": "Saat henüz dörttü.",
+              "uyari": []
+            }
+          ],
+          "seconds": 14.3
+        },
+        "gercek2": {
+          "ham": {
+            "ornek": 150,
+            "kati": 145,
+            "esnek": 146,
+            "kati_pct": 96.67,
+            "esnek_pct": 97.33,
+            "negatif": 96,
+            "yanlis_donusum": 4,
+            "yanlis_donusum_pct": 4.17,
+            "pozitif": 54,
+            "pozitif_dogru": 54
+          },
+          "korumali": {
+            "ornek": 150,
+            "kati": 145,
+            "esnek": 146,
+            "kati_pct": 96.67,
+            "esnek_pct": 97.33,
+            "negatif": 96,
+            "yanlis_donusum": 4,
+            "yanlis_donusum_pct": 4.17,
+            "pozitif": 54,
+            "pozitif_dogru": 54
+          },
+          "koruma_geri_alma": 0,
+          "hatalar": [
+            {
+              "no": 48,
+              "kategori": "atasozu",
+              "girdi": "Soğuk; kırk kat keçe, ben ondan geçe; bir kat deri, ben ondan geri demiş.",
+              "hedef": "Soğuk; kırk kat keçe, ben ondan geçe; bir kat deri, ben ondan geri demiş.",
+              "ham": "Soğuk; 40 kat keçe, ben ondan geçe; bir kat deri, ben ondan geri demiş.",
+              "korumali": "Soğuk; 40 kat keçe, ben ondan geçe; bir kat deri, ben ondan geri demiş.",
+              "uyari": []
+            },
+            {
+              "no": 49,
+              "kategori": "atasozu",
+              "girdi": "Ayının bildiği kırk türkü, kırkı da armut üstüne…",
+              "hedef": "Ayının bildiği kırk türkü, kırkı da armut üstüne…",
+              "ham": "Ayının bildiği 40 TL, 40'ı da armut üstüne…",
+              "korumali": "Ayının bildiği 40 TL, 40'ı da armut üstüne…",
+              "uyari": []
+            },
+            {
+              "no": 73,
+              "kategori": "atasozu",
+              "girdi": "Nereye gitsen okka dört yüz dirhem.",
+              "hedef": "Nereye gitsen okka dört yüz dirhem.",
+              "ham": "Nereye gitsen okka 400 dirhem.",
+              "korumali": "Nereye gitsen okka 400 dirhem.",
+              "uyari": []
+            },
+            {
+              "no": 105,
+              "kategori": "kalip",
+              "girdi": "İkincide gene yoktu.",
+              "hedef": "İkincide gene yoktu.",
+              "ham": "2. gene yoktu.",
+              "korumali": "2. gene yoktu.",
+              "uyari": []
+            }
+          ],
+          "seconds": 7.3
+        },
+        "gercek3": {
+          "ham": {
+            "ornek": 198,
+            "kati": 191,
+            "esnek": 192,
+            "kati_pct": 96.46,
+            "esnek_pct": 96.97,
+            "negatif": 120,
+            "yanlis_donusum": 5,
+            "yanlis_donusum_pct": 4.17,
+            "pozitif": 78,
+            "pozitif_dogru": 77
+          },
+          "korumali": {
+            "ornek": 198,
+            "kati": 191,
+            "esnek": 192,
+            "kati_pct": 96.46,
+            "esnek_pct": 96.97,
+            "negatif": 120,
+            "yanlis_donusum": 5,
+            "yanlis_donusum_pct": 4.17,
+            "pozitif": 78,
+            "pozitif_dogru": 77
+          },
+          "koruma_geri_alma": 0,
+          "hatalar": [
+            {
+              "no": 10,
+              "kategori": "atasozu",
+              "girdi": "Kasım yüz elli, yaz belli.",
+              "hedef": "Kasım yüz elli, yaz belli.",
+              "ham": "Kasım 150, yaz belli.",
+              "korumali": "Kasım 150, yaz belli.",
+              "uyari": []
+            },
+            {
+              "no": 40,
+              "kategori": "atasozu",
+              "girdi": "Bir koyun başı pişinceye kadar, kırk kuzu başı pişer.",
+              "hedef": "Bir koyun başı pişinceye kadar, kırk kuzu başı pişer.",
+              "ham": "Bir koyun başı pişinceye kadar, 40 kuzu başı pişer.",
+              "korumali": "Bir koyun başı pişinceye kadar, 40 kuzu başı pişer.",
+              "uyari": []
+            },
+            {
+              "no": 56,
+              "kategori": "atasozu",
+              "girdi": "Mart dokuzunda çıra yak, bağ buda.",
+              "hedef": "Mart dokuzunda çıra yak, bağ buda.",
+              "ham": "Mart 9'unda çıra yak, bağ buda.",
+              "korumali": "Mart 9'unda çıra yak, bağ buda.",
+              "uyari": []
+            },
+            {
+              "no": 120,
+              "kategori": "para",
+              "girdi": "Hatta küçük satıcı artık \"arabalar beş kuruşa\" diye bağırmayı bile unutmuştu.",
+              "hedef": "Hatta küçük satıcı artık \"arabalar 5 kuruşa\" diye bağırmayı bile unutmuştu.",
+              "ham": "Hatta küçük satıcı artık \"arabalar beş kuruşa\" diye bağırmayı bile unutmuştu.",
+              "korumali": "Hatta küçük satıcı artık \"arabalar beş kuruşa\" diye bağırmayı bile unutmuştu.",
+              "uyari": []
+            },
+            {
+              "no": 128,
+              "kategori": "atasozu",
+              "girdi": "Ağustosun on beşinden sonra ere kaftan, ata çul.",
+              "hedef": "Ağustosun on beşinden sonra ere kaftan, ata çul.",
+              "ham": "Ağustosun 15'inden sonra ere kaftan, ata çul.",
+              "korumali": "Ağustosun 15'inden sonra ere kaftan, ata çul.",
+              "uyari": []
+            },
+            {
+              "no": 159,
+              "kategori": "atasozu",
+              "girdi": "On para on arslanın ağzında.",
+              "hedef": "On para on arslanın ağzında.",
+              "ham": "10 para 10 arslanın ağzında.",
+              "korumali": "10 para 10 arslanın ağzında.",
+              "uyari": []
+            }
+          ],
+          "seconds": 8.8
+        },
+        "gercek4": {
+          "ham": {
+            "ornek": 169,
+            "kati": 161,
+            "esnek": 163,
+            "kati_pct": 95.27,
+            "esnek_pct": 96.45,
+            "negatif": 153,
+            "yanlis_donusum": 4,
+            "yanlis_donusum_pct": 2.61,
+            "pozitif": 16,
+            "pozitif_dogru": 14
+          },
+          "korumali": {
+            "ornek": 169,
+            "kati": 161,
+            "esnek": 163,
+            "kati_pct": 95.27,
+            "esnek_pct": 96.45,
+            "negatif": 153,
+            "yanlis_donusum": 4,
+            "yanlis_donusum_pct": 2.61,
+            "pozitif": 16,
+            "pozitif_dogru": 14
+          },
+          "koruma_geri_alma": 0,
+          "hatalar": [
+            {
+              "no": 3,
+              "kategori": "atasozu",
+              "girdi": "Çiftçinin karnını yarmışlar, kırk tane gelecek yıl çıkmış.",
+              "hedef": "Çiftçinin karnını yarmışlar, kırk tane gelecek yıl çıkmış.",
+              "ham": "Çiftçinin karnını yarmışlar, 40 tane gelecek yıl çıkmış.",
+              "korumali": "Çiftçinin karnını yarmışlar, 40 tane gelecek yıl çıkmış.",
+              "uyari": []
+            },
+            {
+              "no": 14,
+              "kategori": "sira",
+              "girdi": "Vaka Miladi yedinci asırda ve Çin'in payitahtlarından birinde geçer.",
+              "hedef": "Vaka Miladi 7. asırda ve Çin'in payitahtlarından birinde geçer.",
+              "ham": "Vaka Miladi yedinci asırda ve Çin'in payitahtlarından birinde geçer.",
+              "korumali": "Vaka Miladi yedinci asırda ve Çin'in payitahtlarından birinde geçer.",
+              "uyari": []
+            },
+            {
+              "no": 30,
+              "kategori": "atasozu",
+              "girdi": "Binin yarısı beş yüz o da ben de yok.",
+              "hedef": "Binin yarısı beş yüz o da ben de yok.",
+              "ham": "Binin yarısı 500 o da ben de yok.",
+              "korumali": "Binin yarısı 500 o da ben de yok.",
+              "uyari": []
+            },
+            {
+              "no": 77,
+              "kategori": "atasozu",
+              "girdi": "Beş kuruşluk fener o kadar yanar.",
+              "hedef": "Beş kuruşluk fener o kadar yanar.",
+              "ham": "5 kuruşluk fener o kadar yanar.",
+              "korumali": "5 kuruşluk fener o kadar yanar.",
+              "uyari": []
+            },
+            {
+              "no": 85,
+              "kategori": "saat",
+              "girdi": "Saat sabahın üçü.",
+              "hedef": "Saat sabahın 3'ü.",
+              "ham": "Saat sabahın üçü.",
+              "korumali": "Saat sabahın üçü.",
+              "uyari": []
+            },
+            {
+              "no": 133,
+              "kategori": "atasozu",
+              "girdi": "Şubatın sonundan, martın onundan kork.",
+              "hedef": "Şubatın sonundan, martın onundan kork.",
+              "ham": "Şubatın sonundan, martın 10'undan kork.",
+              "korumali": "Şubatın sonundan, martın 10'undan kork.",
+              "uyari": []
+            }
+          ],
+          "seconds": 6.7
+        },
+        "challenge": {
+          "ham": {
+            "ornek": 100,
+            "kati": 100,
+            "esnek": 100,
+            "kati_pct": 100.0,
+            "esnek_pct": 100.0,
+            "negatif": 28,
+            "yanlis_donusum": 0,
+            "yanlis_donusum_pct": 0.0,
+            "pozitif": 72,
+            "pozitif_dogru": 72
+          },
+          "korumali": {
+            "ornek": 100,
+            "kati": 100,
+            "esnek": 100,
+            "kati_pct": 100.0,
+            "esnek_pct": 100.0,
+            "negatif": 28,
+            "yanlis_donusum": 0,
+            "yanlis_donusum_pct": 0.0,
+            "pozitif": 72,
+            "pozitif_dogru": 72
+          },
+          "koruma_geri_alma": 0,
+          "hatalar": [],
+          "seconds": 1.9
+        },
+        "challenge2": {
+          "ham": {
+            "ornek": 50,
+            "kati": 50,
+            "esnek": 50,
+            "kati_pct": 100.0,
+            "esnek_pct": 100.0,
+            "negatif": 21,
+            "yanlis_donusum": 0,
+            "yanlis_donusum_pct": 0.0,
+            "pozitif": 29,
+            "pozitif_dogru": 29
+          },
+          "korumali": {
+            "ornek": 50,
+            "kati": 50,
+            "esnek": 50,
+            "kati_pct": 100.0,
+            "esnek_pct": 100.0,
+            "negatif": 21,
+            "yanlis_donusum": 0,
+            "yanlis_donusum_pct": 0.0,
+            "pozitif": 29,
+            "pozitif_dogru": 29
+          },
+          "koruma_geri_alma": 0,
+          "hatalar": [],
+          "seconds": 1.3
+        },
+        "challenge3": {
+          "ham": {
+            "ornek": 83,
+            "kati": 82,
+            "esnek": 82,
+            "kati_pct": 98.8,
+            "esnek_pct": 98.8,
+            "negatif": 27,
+            "yanlis_donusum": 1,
+            "yanlis_donusum_pct": 3.7,
+            "pozitif": 56,
+            "pozitif_dogru": 56
+          },
+          "korumali": {
+            "ornek": 83,
+            "kati": 83,
+            "esnek": 83,
+            "kati_pct": 100.0,
+            "esnek_pct": 100.0,
+            "negatif": 27,
+            "yanlis_donusum": 0,
+            "yanlis_donusum_pct": 0.0,
+            "pozitif": 56,
+            "pozitif_dogru": 56
+          },
+          "koruma_geri_alma": 1,
+          "hatalar": [],
+          "seconds": 3.3
+        },
+        "challenge4": {
+          "ham": {
+            "ornek": 160,
+            "kati": 153,
+            "esnek": 153,
+            "kati_pct": 95.62,
+            "esnek_pct": 95.62,
+            "negatif": 47,
+            "yanlis_donusum": 3,
+            "yanlis_donusum_pct": 6.38,
+            "pozitif": 113,
+            "pozitif_dogru": 109
+          },
+          "korumali": {
+            "ornek": 160,
+            "kati": 154,
+            "esnek": 154,
+            "kati_pct": 96.25,
+            "esnek_pct": 96.25,
+            "negatif": 47,
+            "yanlis_donusum": 2,
+            "yanlis_donusum_pct": 4.26,
+            "pozitif": 113,
+            "pozitif_dogru": 109
+          },
+          "koruma_geri_alma": 3,
+          "hatalar": [
+            {
+              "no": 27,
+              "kategori": "teknoloji",
+              "girdi": "adaptör on iki volt üç amper değil yirmi dört volt çıkışlı",
+              "hedef": "adaptör 12 V üç amper değil 24 V çıkışlı",
+              "ham": "adaptör 12 V 3 amper değil 24 V çıkışlı",
+              "korumali": "adaptör 12 V 3 amper değil 24 V çıkışlı",
+              "uyari": []
+            },
+            {
+              "no": 77,
+              "kategori": "bulasma",
+              "girdi": "vapur kalkıyor hemen bin beşinci iskeleden inersin",
+              "hedef": "vapur kalkıyor hemen bin 5. iskeleden inersin",
+              "ham": "vapur kalkıyor hemen 1.500. iskeleden inersin",
+              "korumali": "vapur kalkıyor hemen bin beşinci iskeleden inersin",
+              "uyari": [
+                "\"bin beşinci\" → \"1.500.\" geri alındı (sayı değeri tutmuyor)"
+              ]
+            },
+            {
+              "no": 106,
+              "kategori": "kod_uzun",
+              "girdi": "kargo kodu sıfır sıfır sıfır yedi yedi yedi sekiz sekiz sekiz",
+              "hedef": "kargo kodu 000777888",
+              "ham": "kargo kodu 0007777888",
+              "korumali": "kargo kodu sıfır sıfır sıfır yedi yedi yedi sekiz sekiz sekiz",
+              "uyari": [
+                "\"sıfır sıfır sıfır yedi yedi yedi sekiz sekiz sekiz\" → \"0007777888\" geri alındı (sayı değeri tutmuyor)"
+              ]
+            },
+            {
+              "no": 128,
+              "kategori": "negatif_aralik_deyim",
+              "girdi": "üç kuruşluk menfaat için dostunu sattı",
+              "hedef": "üç kuruşluk menfaat için dostunu sattı",
+              "ham": "3 kuruşluk menfaat için dostunu sattı",
+              "korumali": "3 kuruşluk menfaat için dostunu sattı",
+              "uyari": []
+            },
+            {
+              "no": 145,
+              "kategori": "negatif_karar",
+              "girdi": "komşu ellilik bir beyefendiydi",
+              "hedef": "komşu ellilik bir beyefendiydi",
+              "ham": "komşu 50'lik bir beyefendiydi",
+              "korumali": "komşu 50'lik bir beyefendiydi",
+              "uyari": []
+            },
+            {
+              "no": 154,
+              "kategori": "negatif_fiil",
+              "girdi": "asansöre bin dördüncü kata çık",
+              "hedef": "asansöre bin 4. kata çık",
+              "ham": "asansöre 1.004. kata çık",
+              "korumali": "asansöre 1.004. kata çık",
+              "uyari": []
+            }
+          ],
+          "seconds": 4.9
+        }
+      },
+      "kor_toplam_g4_c4": 317,
+      "buyuk_kumeler": {
+        "test": {
+          "ham": {
+            "ornek": 2000,
+            "tam_eslesme": 0.996,
+            "cer": 0.00033755026563738296,
+            "wer": 0.001022685013015991,
+            "sayi_belirteci_dogrulugu": 0.995085995085995,
+            "negatif_ornek": 802,
+            "yanlis_donusum_orani": 0.004987531172069825
+          },
+          "korumali": {
+            "ornek": 2000,
+            "tam_eslesme": 0.9965,
+            "cer": 0.0003228741671314098,
+            "wer": 0.0009297136481963555,
+            "sayi_belirteci_dogrulugu": 0.9944717444717445,
+            "negatif_ornek": 802,
+            "yanlis_donusum_orani": 0.0012468827930174563
+          },
+          "kirilim_korumali": {
+            "aralik": {
+              "ornek": 49,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "buyuk": {
+              "ornek": 40,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "eksi": {
+              "ornek": 24,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "kardinal": {
+              "ornek": 178,
+              "tam_eslesme": 0.9887640449438202,
+              "cer": 0.0013318534961154272,
+              "wer": 0.0029069767441860465,
+              "sayi_belirteci_dogrulugu": 0.9882352941176471,
+              "negatif_ornek": 8,
+              "yanlis_donusum_orani": 0.0
+            },
+            "karisik": {
+              "ornek": 49,
+              "tam_eslesme": 0.9795918367346939,
+              "cer": 0.0011198208286674132,
+              "wer": 0.0058997050147492625,
+              "sayi_belirteci_dogrulugu": 0.9848484848484849,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "kod": {
+              "ornek": 40,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "negatif_dogal": {
+              "ornek": 146,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": null,
+              "negatif_ornek": 146,
+              "yanlis_donusum_orani": 0.0
+            },
+            "negatif_es": {
+              "ornek": 235,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": null,
+              "negatif_ornek": 235,
+              "yanlis_donusum_orani": 0.0
+            },
+            "negatif_kalip": {
+              "ornek": 283,
+              "tam_eslesme": 0.9964664310954063,
+              "cer": 0.0003372112628561794,
+              "wer": 0.0005175983436853002,
+              "sayi_belirteci_dogrulugu": null,
+              "negatif_ornek": 283,
+              "yanlis_donusum_orani": 0.0035335689045936395
+            },
+            "negatif_yazili": {
+              "ornek": 130,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 130,
+              "yanlis_donusum_orani": 0.0
+            },
+            "olcu": {
+              "ornek": 130,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "ondalik": {
+              "ornek": 130,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "para": {
+              "ornek": 129,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "saat": {
+              "ornek": 105,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "sira": {
+              "ornek": 57,
+              "tam_eslesme": 0.9824561403508771,
+              "cer": 0.004123711340206186,
+              "wer": 0.004149377593360996,
+              "sayi_belirteci_dogrulugu": 0.9824561403508771,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "skor": {
+              "ornek": 40,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "tarih": {
+              "ornek": 97,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "telefon": {
+              "ornek": 49,
+              "tam_eslesme": 0.9591836734693877,
+              "cer": 0.0018315018315018315,
+              "wer": 0.010554089709762533,
+              "sayi_belirteci_dogrulugu": 0.9797979797979798,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "yuzde": {
+              "ornek": 89,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            }
+          },
+          "koruma_geri_alma": 5,
+          "hata_sayisi": 7,
+          "hatalar_ilk_50": [
+            {
+              "girdi": "mesaj gelirse sıfır beş yüz elli dokuz yüz dokuz doksan sıfır üç numarasına yönlendir",
+              "hedef": "mesaj gelirse 0550 909 90 03 numarasına yönlendir",
+              "ham": "mesaj gelirse 0559 109 90 03 numarasına yönlendir",
+              "korumali": "mesaj gelirse 0559 109 90 03 numarasına yönlendir",
+              "kategori": "telefon",
+              "sablon": "telefon-017"
+            },
+            {
+              "girdi": "Hesaplama onda tıkandı.",
+              "hedef": "Hesaplama 10'da tıkandı.",
+              "ham": "Hesaplama 10'da tıkandı.",
+              "korumali": "Hesaplama onda tıkandı.",
+              "kategori": "kardinal",
+              "sablon": "kardinal-066"
+            },
+            {
+              "girdi": "şifreye onu ekle",
+              "hedef": "şifreye 10'u ekle",
+              "ham": "şifreye 10'u ekle",
+              "korumali": "şifreye onu ekle",
+              "kategori": "kardinal",
+              "sablon": "kardinal-042"
+            },
+            {
+              "girdi": "telefon sıfır beş yüz otuz üç yüz otuz dokuz seksen bir sıfır altı posta kodu altı üç beş altı altı",
+              "hedef": "telefon 0533 139 81 06 posta kodu 63566",
+              "ham": "telefon 0530 339 81 06 posta kodu 63566",
+              "korumali": "telefon 0530 339 81 06 posta kodu 63566",
+              "kategori": "karisik",
+              "sablon": "karisik-020"
+            },
+            {
+              "girdi": "üçüncü yıl dönümümüz kutlu olsun",
+              "hedef": "3. yıl dönümümüz kutlu olsun",
+              "ham": "üçüncü yıl dönümümüz kutlu olsun",
+              "korumali": "üçüncü yıl dönümümüz kutlu olsun",
+              "kategori": "sira",
+              "sablon": "sira-011"
+            },
+            {
+              "girdi": "Numarayı sıfır beş yüz kırk altı yüz seksen üç on dört seksen beş diye kaydettim.",
+              "hedef": "Numarayı 0540 683 14 85 diye kaydettim.",
+              "ham": "Numarayı 0546 183 14 85 diye kaydettim.",
+              "korumali": "Numarayı 0546 183 14 85 diye kaydettim.",
+              "kategori": "telefon",
+              "sablon": "telefon-014"
+            },
+            {
+              "girdi": "at dört nala koştu",
+              "hedef": "at dört nala koştu",
+              "ham": "at 4 nala koştu",
+              "korumali": "at 4 nala koştu",
+              "kategori": "negatif_kalip",
+              "sablon": "negatif_kalip-112"
+            }
+          ],
+          "seconds": 45.7
+        },
+        "test_v1": {
+          "ham": {
+            "ornek": 2000,
+            "tam_eslesme": 0.999,
+            "cer": 5.7779254358722504e-05,
+            "wer": 0.0003717126661090977,
+            "sayi_belirteci_dogrulugu": 0.9976838448176027,
+            "negatif_ornek": 776,
+            "yanlis_donusum_orani": 0.0
+          },
+          "korumali": {
+            "ornek": 2000,
+            "tam_eslesme": 0.9985,
+            "cer": 0.0008666888153808375,
+            "wer": 0.0013939224979091162,
+            "sayi_belirteci_dogrulugu": 0.9959467284308049,
+            "negatif_ornek": 776,
+            "yanlis_donusum_orani": 0.0
+          },
+          "kirilim_korumali": {
+            "aralik": {
+              "ornek": 60,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "buyuk": {
+              "ornek": 50,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "eksi": {
+              "ornek": 30,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "kardinal": {
+              "ornek": 100,
+              "tam_eslesme": 0.99,
+              "cer": 0.0011240164855751218,
+              "wer": 0.0022271714922048997,
+              "sayi_belirteci_dogrulugu": 0.9880952380952381,
+              "negatif_ornek": 16,
+              "yanlis_donusum_orani": 0.0
+            },
+            "karisik": {
+              "ornek": 60,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "kod": {
+              "ornek": 50,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "negatif_dogal": {
+              "ornek": 180,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": null,
+              "negatif_ornek": 180,
+              "yanlis_donusum_orani": 0.0
+            },
+            "negatif_es": {
+              "ornek": 200,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": null,
+              "negatif_ornek": 200,
+              "yanlis_donusum_orani": 0.0
+            },
+            "negatif_kalip": {
+              "ornek": 220,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": null,
+              "negatif_ornek": 220,
+              "yanlis_donusum_orani": 0.0
+            },
+            "negatif_yazili": {
+              "ornek": 160,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 160,
+              "yanlis_donusum_orani": 0.0
+            },
+            "olcu": {
+              "ornek": 160,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "ondalik": {
+              "ornek": 60,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "para": {
+              "ornek": 140,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "saat": {
+              "ornek": 130,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "sira": {
+              "ornek": 70,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "skor": {
+              "ornek": 50,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "tarih": {
+              "ornek": 120,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "telefon": {
+              "ornek": 60,
+              "tam_eslesme": 0.9666666666666667,
+              "cer": 0.021889400921658985,
+              "wer": 0.03153153153153153,
+              "sayi_belirteci_dogrulugu": 0.9754098360655737,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "yuzde": {
+              "ornek": 100,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            }
+          },
+          "koruma_geri_alma": 2,
+          "hata_sayisi": 3,
+          "hatalar_ilk_50": [
+            {
+              "girdi": "telefon numaram sıfır üç yüz yirmi iki yedi yüz otuz dört dokuz kırk dokuz",
+              "hedef": "telefon numaram 0322 730 49 49",
+              "ham": "telefon numaram 0322 734 99 49",
+              "korumali": "telefon numaram sıfır üç yüz yirmi iki yedi yüz otuz dört dokuz kırk dokuz",
+              "kategori": "telefon",
+              "sablon": "telefon-001"
+            },
+            {
+              "girdi": "ben de xbox onu aldım",
+              "hedef": "ben de xbox 10'u aldım",
+              "ham": "ben de xbox 10'u aldım",
+              "korumali": "ben de xbox onu aldım",
+              "kategori": "kardinal",
+              "sablon": "kardinal-033"
+            },
+            {
+              "girdi": "Telefon numaram artı doksan beş yüz elli beş yüz yetmiş altı elli dört yirmi altı.",
+              "hedef": "Telefon numaram +90 550 576 54 26.",
+              "ham": "Telefon numaram +90 555 176 54 26.",
+              "korumali": "Telefon numaram +90 555 176 54 26.",
+              "kategori": "telefon",
+              "sablon": "telefon-001"
+            }
+          ],
+          "seconds": 47.6
+        },
+        "test_v2": {
+          "ham": {
+            "ornek": 1400,
+            "tam_eslesme": 0.9978571428571429,
+            "cer": 0.00019597852075412534,
+            "wer": 0.00049079754601227,
+            "sayi_belirteci_dogrulugu": 0.9986737400530504,
+            "negatif_ornek": 379,
+            "yanlis_donusum_orani": 0.005277044854881266
+          },
+          "korumali": {
+            "ornek": 1400,
+            "tam_eslesme": 0.9992857142857143,
+            "cer": 0.0009015011954689766,
+            "wer": 0.001226993865030675,
+            "sayi_belirteci_dogrulugu": 0.9973474801061007,
+            "negatif_ornek": 379,
+            "yanlis_donusum_orani": 0.0
+          },
+          "kirilim_korumali": {
+            "aralik": {
+              "ornek": 41,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "bilesik": {
+              "ornek": 56,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "bitisik": {
+              "ornek": 107,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "buyuk": {
+              "ornek": 9,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "kardinal": {
+              "ornek": 91,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 19,
+              "yanlis_donusum_orani": 0.0
+            },
+            "karisik": {
+              "ornek": 56,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "kod": {
+              "ornek": 44,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "negatif_es": {
+              "ornek": 100,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": null,
+              "negatif_ornek": 100,
+              "yanlis_donusum_orani": 0.0
+            },
+            "negatif_kalip": {
+              "ornek": 232,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": null,
+              "negatif_ornek": 232,
+              "yanlis_donusum_orani": 0.0
+            },
+            "olcu": {
+              "ornek": 138,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "para": {
+              "ornek": 55,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "saat": {
+              "ornek": 6,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "saat_deyis": {
+              "ornek": 89,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "sira": {
+              "ornek": 11,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "tarih": {
+              "ornek": 72,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "telefon": {
+              "ornek": 56,
+              "tam_eslesme": 0.9821428571428571,
+              "cer": 0.01763803680981595,
+              "wer": 0.02358490566037736,
+              "sayi_belirteci_dogrulugu": 0.9824561403508771,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "yari": {
+              "ornek": 232,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 28,
+              "yanlis_donusum_orani": 0.0
+            },
+            "yuzde": {
+              "ornek": 5,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            }
+          },
+          "koruma_geri_alma": 3,
+          "hata_sayisi": 1,
+          "hatalar_ilk_50": [
+            {
+              "girdi": "servisin hattı sıfır beş beş iki altı yüz yedi dokuz seksen dört",
+              "hedef": "servisin hattı 0552 600 79 84",
+              "ham": "servisin hattı 0552 607 99 84",
+              "korumali": "servisin hattı sıfır beş beş iki altı yüz yedi dokuz seksen dört",
+              "kategori": "telefon",
+              "sablon": "v2a-tel-006"
+            }
+          ],
+          "seconds": 33.3
+        },
+        "test_v3": {
+          "ham": {
+            "ornek": 5494,
+            "tam_eslesme": 0.9947215143793229,
+            "cer": 0.0007804235913589243,
+            "wer": 0.001162221678492782,
+            "sayi_belirteci_dogrulugu": 0.9894776399849681,
+            "negatif_ornek": 2842,
+            "yanlis_donusum_orani": 0.0003518648838845883
+          },
+          "korumali": {
+            "ornek": 5494,
+            "tam_eslesme": 0.9947215143793229,
+            "cer": 0.00077102089748713,
+            "wer": 0.001101052116466846,
+            "sayi_belirteci_dogrulugu": 0.9894776399849681,
+            "negatif_ornek": 2842,
+            "yanlis_donusum_orani": 0.0003518648838845883
+          },
+          "kirilim_korumali": {
+            "aralik": {
+              "ornek": 120,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "kardinal": {
+              "ornek": 1213,
+              "tam_eslesme": 0.9868095630667766,
+              "cer": 0.00208433949314964,
+              "wer": 0.0030153943818441516,
+              "sayi_belirteci_dogrulugu": 0.9868095630667766,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "karisik": {
+              "ornek": 9,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "negatif_dogal": {
+              "ornek": 1112,
+              "tam_eslesme": 0.9991007194244604,
+              "cer": 6.117080928980691e-05,
+              "wer": 0.00013603591348115902,
+              "sayi_belirteci_dogrulugu": null,
+              "negatif_ornek": 1112,
+              "yanlis_donusum_orani": 0.0008992805755395684
+            },
+            "negatif_kalip": {
+              "ornek": 1730,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": null,
+              "negatif_ornek": 1730,
+              "yanlis_donusum_orani": 0.0
+            },
+            "olcu": {
+              "ornek": 39,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "ondalik": {
+              "ornek": 169,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "para": {
+              "ornek": 786,
+              "tam_eslesme": 0.9974554707379135,
+              "cer": 0.0006161971830985916,
+              "wer": 0.0009864364981504315,
+              "sayi_belirteci_dogrulugu": 0.9974554707379135,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "saat": {
+              "ornek": 237,
+              "tam_eslesme": 0.9831223628691983,
+              "cer": 0.002134296503037268,
+              "wer": 0.0045662100456621,
+              "sayi_belirteci_dogrulugu": 0.9831223628691983,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "sira": {
+              "ornek": 79,
+              "tam_eslesme": 0.9240506329113924,
+              "cer": 0.023214285714285715,
+              "wer": 0.0226628895184136,
+              "sayi_belirteci_dogrulugu": 0.9240506329113924,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            }
+          },
+          "koruma_geri_alma": 0,
+          "hata_sayisi": 29,
+          "hatalar_ilk_50": [
+            {
+              "girdi": "Metinde \"yüzlük bir kasa\" sözü geçiyor.",
+              "hedef": "Metinde \"100'lük bir kasa\" sözü geçiyor.",
+              "ham": "Metinde \"yüzlük bir kasa\" sözü geçiyor.",
+              "korumali": "Metinde \"yüzlük bir kasa\" sözü geçiyor.",
+              "kategori": "kardinal",
+              "sablon": "v3d-d8-0071"
+            },
+            {
+              "girdi": "saat henüz yedidir",
+              "hedef": "saat henüz 7'dir",
+              "ham": "saat henüz yedidir",
+              "korumali": "saat henüz yedidir",
+              "kategori": "saat",
+              "sablon": "v3d-d6-0295"
+            },
+            {
+              "girdi": "Metinde \"yirmi beşlik bir şişe\" sözü geçiyor.",
+              "hedef": "Metinde \"25'lik bir şişe\" sözü geçiyor.",
+              "ham": "Metinde \"yirmi beşlik bir şişe\" sözü geçiyor.",
+              "korumali": "Metinde \"yirmi beşlik bir şişe\" sözü geçiyor.",
+              "kategori": "kardinal",
+              "sablon": "v3d-d8-0071"
+            },
+            {
+              "girdi": "Metinde \"yirmi dörtlük bir kutu\" sözü geçiyor.",
+              "hedef": "Metinde \"24'lük bir kutu\" sözü geçiyor.",
+              "ham": "Metinde \"yirmi dörtlük bir kutu\" sözü geçiyor.",
+              "korumali": "Metinde \"yirmi dörtlük bir kutu\" sözü geçiyor.",
+              "kategori": "kardinal",
+              "sablon": "v3d-d8-0071"
+            },
+            {
+              "girdi": "Metinde \"onluk bir kutu\" sözü geçiyor.",
+              "hedef": "Metinde \"10'luk bir kutu\" sözü geçiyor.",
+              "ham": "Metinde \"onluk bir kutu\" sözü geçiyor.",
+              "korumali": "Metinde \"onluk bir kutu\" sözü geçiyor.",
+              "kategori": "kardinal",
+              "sablon": "v3d-d8-0071"
+            },
+            {
+              "girdi": "defterde beş arşın yazıyor",
+              "hedef": "defterde 5 arşın yazıyor",
+              "ham": "defterde beş arşın yazıyor",
+              "korumali": "defterde beş arşın yazıyor",
+              "kategori": "kardinal",
+              "sablon": "v3d-d7-0042"
+            },
+            {
+              "girdi": "Metinde \"altmışlık bir kutu\" sözü geçiyor.",
+              "hedef": "Metinde \"60'lık bir kutu\" sözü geçiyor.",
+              "ham": "Metinde \"altmışlık bir kutu\" sözü geçiyor.",
+              "korumali": "Metinde \"altmışlık bir kutu\" sözü geçiyor.",
+              "kategori": "kardinal",
+              "sablon": "v3d-d8-0071"
+            },
+            {
+              "girdi": "Metinde \"otuzluk bir kasa\" sözü geçiyor.",
+              "hedef": "Metinde \"30'luk bir kasa\" sözü geçiyor.",
+              "ham": "Metinde \"otuzluk bir kasa\" sözü geçiyor.",
+              "korumali": "Metinde \"otuzluk bir kasa\" sözü geçiyor.",
+              "kategori": "kardinal",
+              "sablon": "v3d-d8-0071"
+            },
+            {
+              "girdi": "Yüz liran olsa ne alırsın.",
+              "hedef": "100 TL'n olsa ne alırsın.",
+              "ham": "Yüz liran olsa ne alırsın.",
+              "korumali": "Yüz liran olsa ne alırsın.",
+              "kategori": "para",
+              "sablon": "v3d-d7-0006"
+            },
+            {
+              "girdi": "Metinde \"yedinci sınıf\" sözü geçiyor.",
+              "hedef": "Metinde \"7. sınıf\" sözü geçiyor.",
+              "ham": "Metinde \"yedinci sınıf\" sözü geçiyor.",
+              "korumali": "Metinde \"yedinci sınıf\" sözü geçiyor.",
+              "kategori": "sira",
+              "sablon": "v3d-d8-0067"
+            },
+            {
+              "girdi": "Metinde \"üçüncü kat\" sözü geçiyor.",
+              "hedef": "Metinde \"3. kat\" sözü geçiyor.",
+              "ham": "Metinde \"üçüncü kat\" sözü geçiyor.",
+              "korumali": "Metinde \"üçüncü kat\" sözü geçiyor.",
+              "kategori": "sira",
+              "sablon": "v3d-d8-0067"
+            },
+            {
+              "girdi": "saat henüz altıdır",
+              "hedef": "saat henüz 6'dır",
+              "ham": "saat henüz altıdır",
+              "korumali": "saat henüz altıdır",
+              "kategori": "saat",
+              "sablon": "v3d-d6-0295"
+            },
+            {
+              "girdi": "Saat henüz üçtür.",
+              "hedef": "Saat henüz 3'tür.",
+              "ham": "Saat henüz üçtür.",
+              "korumali": "Saat henüz üçtür.",
+              "kategori": "saat",
+              "sablon": "v3d-d6-0295"
+            },
+            {
+              "girdi": "Metinde \"seksenlik bir şişe\" sözü geçiyor.",
+              "hedef": "Metinde \"80'lik bir şişe\" sözü geçiyor.",
+              "ham": "Metinde \"seksenlik bir şişe\" sözü geçiyor.",
+              "korumali": "Metinde \"seksenlik bir şişe\" sözü geçiyor.",
+              "kategori": "kardinal",
+              "sablon": "v3d-d8-0071"
+            },
+            {
+              "girdi": "yüz liran olsa ne alırsın",
+              "hedef": "100 TL'n olsa ne alırsın",
+              "ham": "yüz liran olsa ne alırsın",
+              "korumali": "yüz liran olsa ne alırsın",
+              "kategori": "para",
+              "sablon": "v3d-d7-0006"
+            },
+            {
+              "girdi": "Metinde \"yetmişlik bir kasa\" sözü geçiyor.",
+              "hedef": "Metinde \"70'lik bir kasa\" sözü geçiyor.",
+              "ham": "Metinde \"yetmişlik bir kasa\" sözü geçiyor.",
+              "korumali": "Metinde \"yetmişlik bir kasa\" sözü geçiyor.",
+              "kategori": "kardinal",
+              "sablon": "v3d-d8-0071"
+            },
+            {
+              "girdi": "Metinde \"sekizinci sınıf\" sözü geçiyor.",
+              "hedef": "Metinde \"8. sınıf\" sözü geçiyor.",
+              "ham": "Metinde \"sekizinci sınıf\" sözü geçiyor.",
+              "korumali": "Metinde \"sekizinci sınıf\" sözü geçiyor.",
+              "kategori": "sira",
+              "sablon": "v3d-d8-0067"
+            },
+            {
+              "girdi": "Metinde \"yirmilik bir şişe\" sözü geçiyor.",
+              "hedef": "Metinde \"20'lik bir şişe\" sözü geçiyor.",
+              "ham": "Metinde \"yirmilik bir şişe\" sözü geçiyor.",
+              "korumali": "Metinde \"yirmilik bir şişe\" sözü geçiyor.",
+              "kategori": "kardinal",
+              "sablon": "v3d-d8-0071"
+            },
+            {
+              "girdi": "Metinde \"doksanlık bir şişe\" sözü geçiyor.",
+              "hedef": "Metinde \"90'lık bir şişe\" sözü geçiyor.",
+              "ham": "Metinde \"doksanlık bir şişe\" sözü geçiyor.",
+              "korumali": "Metinde \"doksanlık bir şişe\" sözü geçiyor.",
+              "kategori": "kardinal",
+              "sablon": "v3d-d8-0071"
+            },
+            {
+              "girdi": "ev bu bir tek odadan bir de aralıktan ibaretti",
+              "hedef": "ev bu bir tek odadan bir de aralıktan ibaretti",
+              "ham": "ev bu bir tek odadan 1 De aralık'tan ibaretti",
+              "korumali": "ev bu bir tek odadan 1 de aralıktan ibaretti",
+              "kategori": "negatif_dogal",
+              "sablon": "v3d-d1-7e6f0821f2768a272779c871e36f6b7a"
+            },
+            {
+              "girdi": "Metinde \"onluk bir paket\" sözü geçiyor.",
+              "hedef": "Metinde \"10'luk bir paket\" sözü geçiyor.",
+              "ham": "Metinde \"onluk bir paket\" sözü geçiyor.",
+              "korumali": "Metinde \"onluk bir paket\" sözü geçiyor.",
+              "kategori": "kardinal",
+              "sablon": "v3d-d8-0071"
+            },
+            {
+              "girdi": "Defterde beş arşın yazıyor.",
+              "hedef": "Defterde 5 arşın yazıyor.",
+              "ham": "Defterde beş arşın yazıyor.",
+              "korumali": "Defterde beş arşın yazıyor.",
+              "kategori": "kardinal",
+              "sablon": "v3d-d7-0042"
+            },
+            {
+              "girdi": "Metinde \"otuzluk bir torba\" sözü geçiyor.",
+              "hedef": "Metinde \"30'luk bir torba\" sözü geçiyor.",
+              "ham": "Metinde \"otuzluk bir torba\" sözü geçiyor.",
+              "korumali": "Metinde \"otuzluk bir torba\" sözü geçiyor.",
+              "kategori": "kardinal",
+              "sablon": "v3d-d8-0071"
+            },
+            {
+              "girdi": "Metinde \"on beşlik bir kasa\" sözü geçiyor.",
+              "hedef": "Metinde \"15'lik bir kasa\" sözü geçiyor.",
+              "ham": "Metinde \"on beşlik bir kasa\" sözü geçiyor.",
+              "korumali": "Metinde \"on beşlik bir kasa\" sözü geçiyor.",
+              "kategori": "kardinal",
+              "sablon": "v3d-d8-0071"
+            },
+            {
+              "girdi": "Metinde \"on sekizinci sınıf\" sözü geçiyor.",
+              "hedef": "Metinde \"18. sınıf\" sözü geçiyor.",
+              "ham": "Metinde \"on sekizinci sınıf\" sözü geçiyor.",
+              "korumali": "Metinde \"on sekizinci sınıf\" sözü geçiyor.",
+              "kategori": "sira",
+              "sablon": "v3d-d8-0067"
+            },
+            {
+              "girdi": "Metinde \"on beşinci sınıf\" sözü geçiyor.",
+              "hedef": "Metinde \"15. sınıf\" sözü geçiyor.",
+              "ham": "Metinde \"on beşinci sınıf\" sözü geçiyor.",
+              "korumali": "Metinde \"on beşinci sınıf\" sözü geçiyor.",
+              "kategori": "sira",
+              "sablon": "v3d-d8-0067"
+            },
+            {
+              "girdi": "Metinde \"dördüncü bölüm\" sözü geçiyor.",
+              "hedef": "Metinde \"4. bölüm\" sözü geçiyor.",
+              "ham": "Metinde \"dördüncü bölüm\" sözü geçiyor.",
+              "korumali": "Metinde \"dördüncü bölüm\" sözü geçiyor.",
+              "kategori": "sira",
+              "sablon": "v3d-d8-0067"
+            },
+            {
+              "girdi": "Saat henüz beşti.",
+              "hedef": "Saat henüz 5'ti.",
+              "ham": "Saat henüz beşti.",
+              "korumali": "Saat henüz beşti.",
+              "kategori": "saat",
+              "sablon": "v3d-d6-0295"
+            },
+            {
+              "girdi": "Metinde \"yüzlük bir şişe\" sözü geçiyor.",
+              "hedef": "Metinde \"100'lük bir şişe\" sözü geçiyor.",
+              "ham": "Metinde \"yüzlük bir şişe\" sözü geçiyor.",
+              "korumali": "Metinde \"yüzlük bir şişe\" sözü geçiyor.",
+              "kategori": "kardinal",
+              "sablon": "v3d-d8-0071"
+            }
+          ],
+          "seconds": 120.1
+        },
+        "test_v4": {
+          "ham": {
+            "ornek": 3800,
+            "tam_eslesme": 0.9892105263157894,
+            "cer": 0.0012008440217981782,
+            "wer": 0.0016328954204705708,
+            "sayi_belirteci_dogrulugu": 0.9970559371933267,
+            "negatif_ornek": 1597,
+            "yanlis_donusum_orani": 0.015654351909830933
+          },
+          "korumali": {
+            "ornek": 3800,
+            "tam_eslesme": 0.991578947368421,
+            "cer": 0.0010178582660955986,
+            "wer": 0.0012988940844652268,
+            "sayi_belirteci_dogrulugu": 0.9970559371933267,
+            "negatif_ornek": 1597,
+            "yanlis_donusum_orani": 0.014402003757044458
+          },
+          "kirilim_korumali": {
+            "aralik": {
+              "ornek": 90,
+              "tam_eslesme": 0.9888888888888889,
+              "cer": 0.0003477051460361613,
+              "wer": 0.002277904328018223,
+              "sayi_belirteci_dogrulugu": 0.9897959183673469,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "bilesik": {
+              "ornek": 16,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "buyuk": {
+              "ornek": 39,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "kardinal": {
+              "ornek": 152,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "karisik": {
+              "ornek": 585,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "kod": {
+              "ornek": 93,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "negatif_dogal": {
+              "ornek": 664,
+              "tam_eslesme": 0.9804216867469879,
+              "cer": 0.003356571133488252,
+              "wer": 0.0029498525073746312,
+              "sayi_belirteci_dogrulugu": null,
+              "negatif_ornek": 664,
+              "yanlis_donusum_orani": 0.01957831325301205
+            },
+            "negatif_es": {
+              "ornek": 202,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": null,
+              "negatif_ornek": 202,
+              "yanlis_donusum_orani": 0.0
+            },
+            "negatif_kalip": {
+              "ornek": 628,
+              "tam_eslesme": 0.9840764331210191,
+              "cer": 0.0013237335744035127,
+              "wer": 0.0027100271002710027,
+              "sayi_belirteci_dogrulugu": null,
+              "negatif_ornek": 628,
+              "yanlis_donusum_orani": 0.01592356687898089
+            },
+            "negatif_yazili": {
+              "ornek": 103,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 103,
+              "yanlis_donusum_orani": 0.0
+            },
+            "olcu": {
+              "ornek": 465,
+              "tam_eslesme": 0.9827956989247312,
+              "cer": 0.0014570621983425918,
+              "wer": 0.002284408909194746,
+              "sayi_belirteci_dogrulugu": 0.9856887298747764,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "ondalik": {
+              "ornek": 79,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "para": {
+              "ornek": 232,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "saat": {
+              "ornek": 37,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "sira": {
+              "ornek": 74,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "skor": {
+              "ornek": 32,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "tarih": {
+              "ornek": 74,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "yari": {
+              "ornek": 147,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            },
+            "yuzde": {
+              "ornek": 88,
+              "tam_eslesme": 1.0,
+              "cer": 0.0,
+              "wer": 0.0,
+              "sayi_belirteci_dogrulugu": 1.0,
+              "negatif_ornek": 0,
+              "yanlis_donusum_orani": null
+            }
+          },
+          "koruma_geri_alma": 9,
+          "hata_sayisi": 32,
+          "hatalar_ilk_50": [
+            {
+              "girdi": "Ayın başında gigabayt fiyatı kampanyayla birlikte geriledi.",
+              "hedef": "Ayın başında gigabayt fiyatı kampanyayla birlikte geriledi.",
+              "ham": "Ayın başında GB fiyatı kampanyayla birlikte geriledi.",
+              "korumali": "Ayın başında GB fiyatı kampanyayla birlikte geriledi.",
+              "kategori": "negatif_dogal",
+              "sablon": "v4h-h2-064"
+            },
+            {
+              "girdi": "sayı dört beşten fazla çıktı",
+              "hedef": "sayı 4-5'ten fazla çıktı",
+              "ham": "sayı 4.5'ten fazla çıktı",
+              "korumali": "sayı 4.5'ten fazla çıktı",
+              "kategori": "aralik",
+              "sablon": "v4f-f1-023"
+            },
+            {
+              "girdi": "Esnaf için eski kağıtların on para kıymeti kalmadı.",
+              "hedef": "Esnaf için eski kağıtların on para kıymeti kalmadı.",
+              "ham": "Esnaf için eski kağıtların 10 para kıymeti kalmadı.",
+              "korumali": "Esnaf için eski kağıtların 10 para kıymeti kalmadı.",
+              "kategori": "negatif_kalip",
+              "sablon": "v4f-f1-038"
+            },
+            {
+              "girdi": "Gelecek ay gigabayt fiyatı kampanyayla birlikte geriledi.",
+              "hedef": "Gelecek ay gigabayt fiyatı kampanyayla birlikte geriledi.",
+              "ham": "Gelecek ay GB fiyatı kampanyayla birlikte geriledi.",
+              "korumali": "Gelecek ay GB fiyatı kampanyayla birlikte geriledi.",
+              "kategori": "negatif_dogal",
+              "sablon": "v4h-h2-064"
+            },
+            {
+              "girdi": "Sistem kampüste beş bar basınç altında test edildi.",
+              "hedef": "Sistem kampüste 5 bar basınç altında test edildi.",
+              "ham": "Sistem kampüste beş bar basınç altında test edildi.",
+              "korumali": "Sistem kampüste beş bar basınç altında test edildi.",
+              "kategori": "olcu",
+              "sablon": "v4h-h2-042"
+            },
+            {
+              "girdi": "akşamüstü gigabayt fiyatı kampanyayla birlikte geriledi",
+              "hedef": "akşamüstü gigabayt fiyatı kampanyayla birlikte geriledi",
+              "ham": "akşamüstü GB fiyatı kampanyayla birlikte geriledi",
+              "korumali": "akşamüstü GB fiyatı kampanyayla birlikte geriledi",
+              "kategori": "negatif_dogal",
+              "sablon": "v4h-h2-064"
+            },
+            {
+              "girdi": "hâlâ kırk köye haber salma derdindeysen işin zor",
+              "hedef": "hâlâ kırk köye haber salma derdindeysen işin zor",
+              "ham": "hâlâ 40 köye haber salma derdindeysen işin zor",
+              "korumali": "hâlâ 40 köye haber salma derdindeysen işin zor",
+              "kategori": "negatif_kalip",
+              "sablon": "v4g-g1-0059"
+            },
+            {
+              "girdi": "Dün akşam gigabayt fiyatı kampanyayla birlikte geriledi.",
+              "hedef": "Dün akşam gigabayt fiyatı kampanyayla birlikte geriledi.",
+              "ham": "Dün akşam GB fiyatı kampanyayla birlikte geriledi.",
+              "korumali": "Dün akşam GB fiyatı kampanyayla birlikte geriledi.",
+              "kategori": "negatif_dogal",
+              "sablon": "v4h-h2-064"
+            },
+            {
+              "girdi": "O sahneyi görünce aklıma on iki ada geldi.",
+              "hedef": "O sahneyi görünce aklıma on iki ada geldi.",
+              "ham": "O sahneyi görünce aklıma 12 ada geldi.",
+              "korumali": "O sahneyi görünce aklıma 12 ada geldi.",
+              "kategori": "negatif_kalip",
+              "sablon": "v4g-g1-0097"
+            },
+            {
+              "girdi": "dün akşam gigabayt fiyatı kampanyayla birlikte geriledi",
+              "hedef": "dün akşam gigabayt fiyatı kampanyayla birlikte geriledi",
+              "ham": "dün akşam GB fiyatı kampanyayla birlikte geriledi",
+              "korumali": "dün akşam GB fiyatı kampanyayla birlikte geriledi",
+              "kategori": "negatif_dogal",
+              "sablon": "v4h-h2-064"
+            },
+            {
+              "girdi": "Sistem stüdyoda yedi bar basınç altında test edildi.",
+              "hedef": "Sistem stüdyoda 7 bar basınç altında test edildi.",
+              "ham": "Sistem stüdyoda yedi bar basınç altında test edildi.",
+              "korumali": "Sistem stüdyoda yedi bar basınç altında test edildi.",
+              "kategori": "olcu",
+              "sablon": "v4h-h2-042"
+            },
+            {
+              "girdi": "Bu işin sonu iki seksen hâline gelecek.",
+              "hedef": "Bu işin sonu iki seksen hâline gelecek.",
+              "ham": "Bu işin sonu 2-80 hâline gelecek.",
+              "korumali": "Bu işin sonu 2-80 hâline gelecek.",
+              "kategori": "negatif_kalip",
+              "sablon": "v4g-g1-0500"
+            },
+            {
+              "girdi": "Bugün on paralık bir hata yüzünden herkes gerildi.",
+              "hedef": "Bugün on paralık bir hata yüzünden herkes gerildi.",
+              "ham": "Bugün 10 paralık bir hata yüzünden herkes gerildi.",
+              "korumali": "Bugün 10 paralık bir hata yüzünden herkes gerildi.",
+              "kategori": "negatif_kalip",
+              "sablon": "v4f-f1-038"
+            },
+            {
+              "girdi": "Son raporda gigabayt fiyatı kampanyayla birlikte geriledi.",
+              "hedef": "Son raporda gigabayt fiyatı kampanyayla birlikte geriledi.",
+              "ham": "Son raporda GB fiyatı kampanyayla birlikte geriledi.",
+              "korumali": "Son raporda GB fiyatı kampanyayla birlikte geriledi.",
+              "kategori": "negatif_dogal",
+              "sablon": "v4h-h2-064"
+            },
+            {
+              "girdi": "Salı günü gigabayt fiyatı kampanyayla birlikte geriledi.",
+              "hedef": "Salı günü gigabayt fiyatı kampanyayla birlikte geriledi.",
+              "ham": "Salı günü GB fiyatı kampanyayla birlikte geriledi.",
+              "korumali": "Salı günü GB fiyatı kampanyayla birlikte geriledi.",
+              "kategori": "negatif_dogal",
+              "sablon": "v4h-h2-064"
+            },
+            {
+              "girdi": "Annem o gün tam on iki ada gibiydi.",
+              "hedef": "Annem o gün tam on iki ada gibiydi.",
+              "ham": "Annem o gün tam 12 ada gibiydi.",
+              "korumali": "Annem o gün tam 12 ada gibiydi.",
+              "kategori": "negatif_kalip",
+              "sablon": "v4g-g1-0097"
+            },
+            {
+              "girdi": "Dün gigabayt fiyatı kampanyayla birlikte geriledi.",
+              "hedef": "Dün gigabayt fiyatı kampanyayla birlikte geriledi.",
+              "ham": "Dün GB fiyatı kampanyayla birlikte geriledi.",
+              "korumali": "Dün GB fiyatı kampanyayla birlikte geriledi.",
+              "kategori": "negatif_dogal",
+              "sablon": "v4h-h2-064"
+            },
+            {
+              "girdi": "Perşembe günü gigabayt fiyatı kampanyayla birlikte geriledi.",
+              "hedef": "Perşembe günü gigabayt fiyatı kampanyayla birlikte geriledi.",
+              "ham": "Perşembe günü GB fiyatı kampanyayla birlikte geriledi.",
+              "korumali": "Perşembe günü GB fiyatı kampanyayla birlikte geriledi.",
+              "kategori": "negatif_dogal",
+              "sablon": "v4h-h2-064"
+            },
+            {
+              "girdi": "Sistem depoda dört bar basınç altında test edildi.",
+              "hedef": "Sistem depoda 4 bar basınç altında test edildi.",
+              "ham": "Sistem depoda dört bar basınç altında test edildi.",
+              "korumali": "Sistem depoda dört bar basınç altında test edildi.",
+              "kategori": "olcu",
+              "sablon": "v4h-h2-042"
+            },
+            {
+              "girdi": "Bu işin sonu üç kuruş hâline gelecek.",
+              "hedef": "Bu işin sonu üç kuruş hâline gelecek.",
+              "ham": "Bu işin sonu 3 kuruş hâline gelecek.",
+              "korumali": "Bu işin sonu 3 kuruş hâline gelecek.",
+              "kategori": "negatif_kalip",
+              "sablon": "v4g-g1-0438"
+            },
+            {
+              "girdi": "Çarşamba günü gigabayt fiyatı kampanyayla birlikte geriledi.",
+              "hedef": "Çarşamba günü gigabayt fiyatı kampanyayla birlikte geriledi.",
+              "ham": "Çarşamba günü GB fiyatı kampanyayla birlikte geriledi.",
+              "korumali": "Çarşamba günü GB fiyatı kampanyayla birlikte geriledi.",
+              "kategori": "negatif_dogal",
+              "sablon": "v4h-h2-064"
+            },
+            {
+              "girdi": "defterime not düşmüştüm bir kuruşun hesabını yapar",
+              "hedef": "defterime not düşmüştüm bir kuruşun hesabını yapar",
+              "ham": "defterime not düşmüştüm 1 kuruşun hesabını yapar",
+              "korumali": "defterime not düşmüştüm 1 kuruşun hesabını yapar",
+              "kategori": "negatif_kalip",
+              "sablon": "v4g-g1-0543"
+            },
+            {
+              "girdi": "Sistem markette sekiz bar basınç altında test edildi.",
+              "hedef": "Sistem markette 8 bar basınç altında test edildi.",
+              "ham": "Sistem markette sekiz bar basınç altında test edildi.",
+              "korumali": "Sistem markette sekiz bar basınç altında test edildi.",
+              "kategori": "olcu",
+              "sablon": "v4h-h2-042"
+            },
+            {
+              "girdi": "son raporda gigabayt fiyatı kampanyayla birlikte geriledi",
+              "hedef": "son raporda gigabayt fiyatı kampanyayla birlikte geriledi",
+              "ham": "son raporda GB fiyatı kampanyayla birlikte geriledi",
+              "korumali": "son raporda GB fiyatı kampanyayla birlikte geriledi",
+              "kategori": "negatif_dogal",
+              "sablon": "v4h-h2-064"
+            },
+            {
+              "girdi": "Koordinatör için boş vaatlerin on para kıymeti kalmadı.",
+              "hedef": "Koordinatör için boş vaatlerin on para kıymeti kalmadı.",
+              "ham": "Koordinatör için boş vaatlerin 10 para kıymeti kalmadı.",
+              "korumali": "Koordinatör için boş vaatlerin 10 para kıymeti kalmadı.",
+              "kategori": "negatif_kalip",
+              "sablon": "v4f-f1-038"
+            },
+            {
+              "girdi": "Herkes bilsin ki kırk kapı aşındırıp ancak işini gördü.",
+              "hedef": "Herkes bilsin ki kırk kapı aşındırıp ancak işini gördü.",
+              "ham": "Herkes bilsin ki 40 kapı aşındırıp ancak işini gördü.",
+              "korumali": "Herkes bilsin ki 40 kapı aşındırıp ancak işini gördü.",
+              "kategori": "negatif_kalip",
+              "sablon": "v4g-g1-0013"
+            },
+            {
+              "girdi": "Akşamüstü gigabayt fiyatı kampanyayla birlikte geriledi.",
+              "hedef": "Akşamüstü gigabayt fiyatı kampanyayla birlikte geriledi.",
+              "ham": "Akşamüstü GB fiyatı kampanyayla birlikte geriledi.",
+              "korumali": "Akşamüstü GB fiyatı kampanyayla birlikte geriledi.",
+              "kategori": "negatif_dogal",
+              "sablon": "v4h-h2-064"
+            },
+            {
+              "girdi": "Sistem stüdyoda dört bar basınç altında test edildi.",
+              "hedef": "Sistem stüdyoda 4 bar basınç altında test edildi.",
+              "ham": "Sistem stüdyoda dört bar basınç altında test edildi.",
+              "korumali": "Sistem stüdyoda dört bar basınç altında test edildi.",
+              "kategori": "olcu",
+              "sablon": "v4h-h2-042"
+            },
+            {
+              "girdi": "Sistem mağazada üç bar basınç altında test edildi.",
+              "hedef": "Sistem mağazada 3 bar basınç altında test edildi.",
+              "ham": "Sistem mağazada üç bar basınç altında test edildi.",
+              "korumali": "Sistem mağazada üç bar basınç altında test edildi.",
+              "kategori": "olcu",
+              "sablon": "v4h-h2-042"
+            },
+            {
+              "girdi": "Sistem mağazada sekiz bar basınç altında test edildi.",
+              "hedef": "Sistem mağazada 8 bar basınç altında test edildi.",
+              "ham": "Sistem mağazada sekiz bar basınç altında test edildi.",
+              "korumali": "Sistem mağazada sekiz bar basınç altında test edildi.",
+              "kategori": "olcu",
+              "sablon": "v4h-h2-042"
+            },
+            {
+              "girdi": "pazartesi gigabayt fiyatı kampanyayla birlikte geriledi",
+              "hedef": "pazartesi gigabayt fiyatı kampanyayla birlikte geriledi",
+              "ham": "pazartesi GB fiyatı kampanyayla birlikte geriledi",
+              "korumali": "pazartesi GB fiyatı kampanyayla birlikte geriledi",
+              "kategori": "negatif_dogal",
+              "sablon": "v4h-h2-064"
+            },
+            {
+              "girdi": "Sistem şubede sekiz bar basınç altında test edildi.",
+              "hedef": "Sistem şubede 8 bar basınç altında test edildi.",
+              "ham": "Sistem şubede sekiz bar basınç altında test edildi.",
+              "korumali": "Sistem şubede sekiz bar basınç altında test edildi.",
+              "kategori": "olcu",
+              "sablon": "v4h-h2-042"
+            }
+          ],
+          "seconds": 107.0
+        }
+      }
+    },
+    "latest": {
+      "state": {
+        "step": 18930,
+        "best_loss": 0.0013438378940000821,
+        "best_step": 18000,
+        "bad_evaluations": 1,
+        "elapsed_seconds": 9762.051999468,
+        "examples_processed": 605760
+      },
+      "kucuk_kumeler": {
+        "gercek": {
+          "ham": {
+            "ornek": 279,
+            "kati": 266,
+            "esnek": 268,
+            "kati_pct": 95.34,
+            "esnek_pct": 96.06,
+            "negatif": 163,
+            "yanlis_donusum": 4,
+            "yanlis_donusum_pct": 2.45,
+            "pozitif": 116,
+            "pozitif_dogru": 109
+          },
+          "korumali": {
+            "ornek": 279,
+            "kati": 267,
+            "esnek": 270,
+            "kati_pct": 95.7,
+            "esnek_pct": 96.77,
+            "negatif": 163,
+            "yanlis_donusum": 3,
+            "yanlis_donusum_pct": 1.84,
+            "pozitif": 116,
+            "pozitif_dogru": 110
+          },
+          "koruma_geri_alma": 3,
+          "hatalar": [
+            {
+              "no": 41,
+              "kategori": "kardinal",
+              "girdi": "Döndü, yokuşa arkasını seksen altı verdi; böyle çıkmak istedi…",
+              "hedef": "Döndü, yokuşa arkasını 86 verdi; böyle çıkmak istedi…",
+              "ham": "Döndü, yokuşa arkasını seksen altı verdi; böyle çıkmak istedi…",
+              "korumali": "Döndü, yokuşa arkasını seksen altı verdi; böyle çıkmak istedi…",
+              "uyari": []
+            },
+            {
+              "no": 60,
+              "kategori": "atasozu",
+              "girdi": "Yaş yetmiş, iş bitmiş.",
+              "hedef": "Yaş yetmiş, iş bitmiş.",
+              "ham": "Yaş 70, iş bitmiş.",
+              "korumali": "Yaş 70, iş bitmiş.",
+              "uyari": []
+            },
+            {
+              "no": 79,
+              "kategori": "kardinal",
+              "girdi": "Elli sene oluyor herhalde… Babam bu köye yerleştiğinde ben on beş yaşında vardım…",
+              "hedef": "50 sene oluyor herhalde… Babam bu köye yerleştiğinde ben 15 yaşında vardım…",
+              "ham": "Babam bu köye yerleştiğinde ben 15 yaşında vardım…",
+              "korumali": "Elli sene oluyor herhalde… Babam bu köye yerleştiğinde ben 15 yaşında vardım…",
+              "uyari": [
+                "silinen \"Elli sene oluyor herhalde…\" geri alındı"
+              ]
+            },
+            {
+              "no": 113,
+              "kategori": "atasozu",
+              "girdi": "Dervişlik olaydı taç ile hırka, ben de alırdım otuza kırka.",
+              "hedef": "Dervişlik olaydı taç ile hırka, ben de alırdım otuza kırka.",
+              "ham": "Dervişlik olaydı taç ile hırka, ben de alırdım 30'a 40'a.",
+              "korumali": "Dervişlik olaydı taç ile hırka, ben de alırdım 30'a 40'a.",
+              "uyari": []
+            },
+            {
+              "no": 116,
+              "kategori": "kardinal",
+              "girdi": "\"Kırk yaşında adam aklı başında oturmazsa işte böyle olur\" diye başladı.",
+              "hedef": "\"40 yaşında adam aklı başında oturmazsa işte böyle olur\" diye başladı.",
+              "ham": "\"Kırk yaşında adam aklı başında oturmazsa işte böyle olur\" diye başladı.",
+              "korumali": "\"Kırk yaşında adam aklı başında oturmazsa işte böyle olur\" diye başladı.",
+              "uyari": []
+            },
+            {
+              "no": 118,
+              "kategori": "kardinal",
+              "girdi": "Sen bu usulü daha ziyade kırkını geçmiş memurlarla, lise talebesine tatbik edecektin.",
+              "hedef": "Sen bu usulü daha ziyade 40'ını geçmiş memurlarla, lise talebesine tatbik edecektin.",
+              "ham": "Sen bu usulü daha ziyade kırkını geçmiş memurlarla, lise talebesine tatbik edecektin.",
+              "korumali": "Sen bu usulü daha ziyade kırkını geçmiş memurlarla, lise talebesine tatbik edecektin.",
+              "uyari": []
+            },
+            {
+              "no": 122,
+              "kategori": "saat",
+              "girdi": "Saat tam dokuzda, ziyaret günü olmadığı halde, nöbetçi doktordan hastayı görmek müsaadesini aldım.",
+              "hedef": "Saat tam 9'da, ziyaret günü olmadığı halde, nöbetçi doktordan hastayı görmek müsaadesini aldım.",
+              "ham": "Saat tam dokuzda, ziyaret günü olmadığı halde, nöbetçi doktordan hastayı görmek müsaadesini aldım.",
+              "korumali": "Saat tam dokuzda, ziyaret günü olmadığı halde, nöbetçi doktordan hastayı görmek müsaadesini aldım.",
+              "uyari": []
+            },
+            {
+              "no": 159,
+              "kategori": "saat",
+              "girdi": "Saat henüz dörttü.",
+              "hedef": "Saat henüz 4'tü.",
+              "ham": "Saat henüz dörttü.",
+              "korumali": "Saat henüz dörttü.",
+              "uyari": []
+            },
+            {
+              "no": 265,
+              "kategori": "kalip",
+              "girdi": "Kerim Ağa, bir aralık: \"Acaba vadem geldi mi ki?\" diye düşündü.",
+              "hedef": "Kerim Ağa, bir aralık: \"Acaba vadem geldi mi ki?\" diye düşündü.",
+              "ham": "Kerim Ağa, 1 Aralık: \"Acaba vadem geldi mi ki?\" diye düşündü.",
+              "korumali": "Kerim Ağa, 1 Aralık: \"Acaba vadem geldi mi ki?\" diye düşündü.",
+              "uyari": []
+            }
+          ],
+          "seconds": 10.3
+        },
+        "gercek2": {
+          "ham": {
+            "ornek": 150,
+            "kati": 147,
+            "esnek": 147,
+            "kati_pct": 98.0,
+            "esnek_pct": 98.0,
+            "negatif": 96,
+            "yanlis_donusum": 3,
+            "yanlis_donusum_pct": 3.12,
+            "pozitif": 54,
+            "pozitif_dogru": 54
+          },
+          "korumali": {
+            "ornek": 150,
+            "kati": 147,
+            "esnek": 147,
+            "kati_pct": 98.0,
+            "esnek_pct": 98.0,
+            "negatif": 96,
+            "yanlis_donusum": 3,
+            "yanlis_donusum_pct": 3.12,
+            "pozitif": 54,
+            "pozitif_dogru": 54
+          },
+          "koruma_geri_alma": 0,
+          "hatalar": [
+            {
+              "no": 48,
+              "kategori": "atasozu",
+              "girdi": "Soğuk; kırk kat keçe, ben ondan geçe; bir kat deri, ben ondan geri demiş.",
+              "hedef": "Soğuk; kırk kat keçe, ben ondan geçe; bir kat deri, ben ondan geri demiş.",
+              "ham": "Soğuk; 40 kat keçe, ben ondan geçe; bir kat deri, ben ondan geri demiş.",
+              "korumali": "Soğuk; 40 kat keçe, ben ondan geçe; bir kat deri, ben ondan geri demiş.",
+              "uyari": []
+            },
+            {
+              "no": 49,
+              "kategori": "atasozu",
+              "girdi": "Ayının bildiği kırk türkü, kırkı da armut üstüne…",
+              "hedef": "Ayının bildiği kırk türkü, kırkı da armut üstüne…",
+              "ham": "Ayının bildiği 40 TL, 40'ı da armut üstüne…",
+              "korumali": "Ayının bildiği 40 TL, 40'ı da armut üstüne…",
+              "uyari": []
+            },
+            {
+              "no": 73,
+              "kategori": "atasozu",
+              "girdi": "Nereye gitsen okka dört yüz dirhem.",
+              "hedef": "Nereye gitsen okka dört yüz dirhem.",
+              "ham": "Nereye gitsen okka 400 dirhem.",
+              "korumali": "Nereye gitsen okka 400 dirhem.",
+              "uyari": []
+            }
+          ],
+          "seconds": 7.5
+        },
+        "gercek3": {
+          "ham": {
+            "ornek": 198,
+            "kati": 191,
+            "esnek": 192,
+            "kati_pct": 96.46,
+            "esnek_pct": 96.97,
+            "negatif": 120,
+            "yanlis_donusum": 6,
+            "yanlis_donusum_pct": 5.0,
+            "pozitif": 78,
+            "pozitif_dogru": 78
+          },
+          "korumali": {
+            "ornek": 198,
+            "kati": 191,
+            "esnek": 192,
+            "kati_pct": 96.46,
+            "esnek_pct": 96.97,
+            "negatif": 120,
+            "yanlis_donusum": 6,
+            "yanlis_donusum_pct": 5.0,
+            "pozitif": 78,
+            "pozitif_dogru": 78
+          },
+          "koruma_geri_alma": 0,
+          "hatalar": [
+            {
+              "no": 10,
+              "kategori": "atasozu",
+              "girdi": "Kasım yüz elli, yaz belli.",
+              "hedef": "Kasım yüz elli, yaz belli.",
+              "ham": "Kasım 150, yaz belli.",
+              "korumali": "Kasım 150, yaz belli.",
+              "uyari": []
+            },
+            {
+              "no": 40,
+              "kategori": "atasozu",
+              "girdi": "Bir koyun başı pişinceye kadar, kırk kuzu başı pişer.",
+              "hedef": "Bir koyun başı pişinceye kadar, kırk kuzu başı pişer.",
+              "ham": "Bir koyun başı pişinceye kadar, 40 kuzu başı pişer.",
+              "korumali": "Bir koyun başı pişinceye kadar, 40 kuzu başı pişer.",
+              "uyari": []
+            },
+            {
+              "no": 56,
+              "kategori": "atasozu",
+              "girdi": "Mart dokuzunda çıra yak, bağ buda.",
+              "hedef": "Mart dokuzunda çıra yak, bağ buda.",
+              "ham": "Mart 9'unda çıra yak, bağ buda.",
+              "korumali": "Mart 9'unda çıra yak, bağ buda.",
+              "uyari": []
+            },
+            {
+              "no": 108,
+              "kategori": "kalip",
+              "girdi": "Birkaç bin sandık da Dörtyol malı var.",
+              "hedef": "Birkaç bin sandık da Dörtyol malı var.",
+              "ham": "Birkaç 1.000 sandık da Dörtyol malı var.",
+              "korumali": "Birkaç 1.000 sandık da Dörtyol malı var.",
+              "uyari": []
+            },
+            {
+              "no": 128,
+              "kategori": "atasozu",
+              "girdi": "Ağustosun on beşinden sonra ere kaftan, ata çul.",
+              "hedef": "Ağustosun on beşinden sonra ere kaftan, ata çul.",
+              "ham": "Ağustosun 15'inden sonra ere kaftan, ata çul.",
+              "korumali": "Ağustosun 15'inden sonra ere kaftan, ata çul.",
+              "uyari": []
+            },
+            {
+              "no": 159,
+              "kategori": "atasozu",
+              "girdi": "On para on arslanın ağzında.",
+              "hedef": "On para on arslanın ağzında.",
+              "ham": "10 para 10 arslanın ağzında.",
+              "korumali": "10 para 10 arslanın ağzında.",
+              "uyari": []
+            }
+          ],
+          "seconds": 8.8
+        },
+        "gercek4": {
+          "ham": {
+            "ornek": 169,
+            "kati": 162,
+            "esnek": 162,
+            "kati_pct": 95.86,
+            "esnek_pct": 95.86,
+            "negatif": 153,
+            "yanlis_donusum": 6,
+            "yanlis_donusum_pct": 3.92,
+            "pozitif": 16,
+            "pozitif_dogru": 15
+          },
+          "korumali": {
+            "ornek": 169,
+            "kati": 163,
+            "esnek": 163,
+            "kati_pct": 96.45,
+            "esnek_pct": 96.45,
+            "negatif": 153,
+            "yanlis_donusum": 5,
+            "yanlis_donusum_pct": 3.27,
+            "pozitif": 16,
+            "pozitif_dogru": 15
+          },
+          "koruma_geri_alma": 1,
+          "hatalar": [
+            {
+              "no": 3,
+              "kategori": "atasozu",
+              "girdi": "Çiftçinin karnını yarmışlar, kırk tane gelecek yıl çıkmış.",
+              "hedef": "Çiftçinin karnını yarmışlar, kırk tane gelecek yıl çıkmış.",
+              "ham": "Çiftçinin karnını yarmışlar, 40 tane gelecek yıl çıkmış.",
+              "korumali": "Çiftçinin karnını yarmışlar, 40 tane gelecek yıl çıkmış.",
+              "uyari": []
+            },
+            {
+              "no": 14,
+              "kategori": "sira",
+              "girdi": "Vaka Miladi yedinci asırda ve Çin'in payitahtlarından birinde geçer.",
+              "hedef": "Vaka Miladi 7. asırda ve Çin'in payitahtlarından birinde geçer.",
+              "ham": "Vaka Miladi yedinci asırda ve Çin'in payitahtlarından birinde geçer.",
+              "korumali": "Vaka Miladi yedinci asırda ve Çin'in payitahtlarından birinde geçer.",
+              "uyari": []
+            },
+            {
+              "no": 30,
+              "kategori": "atasozu",
+              "girdi": "Binin yarısı beş yüz o da ben de yok.",
+              "hedef": "Binin yarısı beş yüz o da ben de yok.",
+              "ham": "Binin yarısı 500 o da ben de yok.",
+              "korumali": "Binin yarısı 500 o da ben de yok.",
+              "uyari": []
+            },
+            {
+              "no": 74,
+              "kategori": "atasozu",
+              "girdi": "Üç kuruşluk eşeğin beş paralık sıpası olur.",
+              "hedef": "Üç kuruşluk eşeğin beş paralık sıpası olur.",
+              "ham": "3 kuruşluk eşeğin beş paralık sıpası olur.",
+              "korumali": "3 kuruşluk eşeğin beş paralık sıpası olur.",
+              "uyari": []
+            },
+            {
+              "no": 77,
+              "kategori": "atasozu",
+              "girdi": "Beş kuruşluk fener o kadar yanar.",
+              "hedef": "Beş kuruşluk fener o kadar yanar.",
+              "ham": "5 kuruşluk fener o kadar yanar.",
+              "korumali": "5 kuruşluk fener o kadar yanar.",
+              "uyari": []
+            },
+            {
+              "no": 133,
+              "kategori": "atasozu",
+              "girdi": "Şubatın sonundan, martın onundan kork.",
+              "hedef": "Şubatın sonundan, martın onundan kork.",
+              "ham": "Şubatın sonundan, martın 10'undan kork.",
+              "korumali": "Şubatın sonundan, martın 10'undan kork.",
+              "uyari": []
+            }
+          ],
+          "seconds": 6.7
+        },
+        "challenge": {
+          "ham": {
+            "ornek": 100,
+            "kati": 100,
+            "esnek": 100,
+            "kati_pct": 100.0,
+            "esnek_pct": 100.0,
+            "negatif": 28,
+            "yanlis_donusum": 0,
+            "yanlis_donusum_pct": 0.0,
+            "pozitif": 72,
+            "pozitif_dogru": 72
+          },
+          "korumali": {
+            "ornek": 100,
+            "kati": 100,
+            "esnek": 100,
+            "kati_pct": 100.0,
+            "esnek_pct": 100.0,
+            "negatif": 28,
+            "yanlis_donusum": 0,
+            "yanlis_donusum_pct": 0.0,
+            "pozitif": 72,
+            "pozitif_dogru": 72
+          },
+          "koruma_geri_alma": 0,
+          "hatalar": [],
+          "seconds": 1.9
+        },
+        "challenge2": {
+          "ham": {
+            "ornek": 50,
+            "kati": 50,
+            "esnek": 50,
+            "kati_pct": 100.0,
+            "esnek_pct": 100.0,
+            "negatif": 21,
+            "yanlis_donusum": 0,
+            "yanlis_donusum_pct": 0.0,
+            "pozitif": 29,
+            "pozitif_dogru": 29
+          },
+          "korumali": {
+            "ornek": 50,
+            "kati": 50,
+            "esnek": 50,
+            "kati_pct": 100.0,
+            "esnek_pct": 100.0,
+            "negatif": 21,
+            "yanlis_donusum": 0,
+            "yanlis_donusum_pct": 0.0,
+            "pozitif": 29,
+            "pozitif_dogru": 29
+          },
+          "koruma_geri_alma": 0,
+          "hatalar": [],
+          "seconds": 1.3
+        },
+        "challenge3": {
+          "ham": {
+            "ornek": 83,
+            "kati": 82,
+            "esnek": 82,
+            "kati_pct": 98.8,
+            "esnek_pct": 98.8,
+            "negatif": 27,
+            "yanlis_donusum": 1,
+            "yanlis_donusum_pct": 3.7,
+            "pozitif": 56,
+            "pozitif_dogru": 56
+          },
+          "korumali": {
+            "ornek": 83,
+            "kati": 83,
+            "esnek": 83,
+            "kati_pct": 100.0,
+            "esnek_pct": 100.0,
+            "negatif": 27,
+            "yanlis_donusum": 0,
+            "yanlis_donusum_pct": 0.0,
+            "pozitif": 56,
+            "pozitif_dogru": 56
+          },
+          "koruma_geri_alma": 1,
+          "hatalar": [],
+          "seconds": 3.3
+        },
+        "challenge4": {
+          "ham": {
+            "ornek": 160,
+            "kati": 153,
+            "esnek": 153,
+            "kati_pct": 95.62,
+            "esnek_pct": 95.62,
+            "negatif": 47,
+            "yanlis_donusum": 3,
+            "yanlis_donusum_pct": 6.38,
+            "pozitif": 113,
+            "pozitif_dogru": 109
+          },
+          "korumali": {
+            "ornek": 160,
+            "kati": 154,
+            "esnek": 154,
+            "kati_pct": 96.25,
+            "esnek_pct": 96.25,
+            "negatif": 47,
+            "yanlis_donusum": 2,
+            "yanlis_donusum_pct": 4.26,
+            "pozitif": 113,
+            "pozitif_dogru": 109
+          },
+          "koruma_geri_alma": 2,
+          "hatalar": [
+            {
+              "no": 27,
+              "kategori": "teknoloji",
+              "girdi": "adaptör on iki volt üç amper değil yirmi dört volt çıkışlı",
+              "hedef": "adaptör 12 V üç amper değil 24 V çıkışlı",
+              "ham": "adaptör 12 V 3 amper değil 24 V çıkışlı",
+              "korumali": "adaptör 12 V 3 amper değil 24 V çıkışlı",
+              "uyari": []
+            },
+            {
+              "no": 77,
+              "kategori": "bulasma",
+              "girdi": "vapur kalkıyor hemen bin beşinci iskeleden inersin",
+              "hedef": "vapur kalkıyor hemen bin 5. iskeleden inersin",
+              "ham": "vapur kalkıyor hemen 1.500. iskeleden inersin",
+              "korumali": "vapur kalkıyor hemen bin beşinci iskeleden inersin",
+              "uyari": [
+                "\"bin beşinci\" → \"1.500.\" geri alındı (sayı değeri tutmuyor)"
+              ]
+            },
+            {
+              "no": 118,
+              "kategori": "cok_cumle",
+              "girdi": "Tren sekiz buçukta kalktı. Yolculuk üç saat yirmi dakika sürdü.",
+              "hedef": "Tren 8.30'da kalktı. Yolculuk 3 saat 20 dakika sürdü.",
+              "ham": "Tren 8,5'te kalktı. Yolculuk 3 saat 20 dakika sürdü.",
+              "korumali": "Tren 8,5'te kalktı. Yolculuk 3 saat 20 dakika sürdü.",
+              "uyari": []
+            },
+            {
+              "no": 128,
+              "kategori": "negatif_aralik_deyim",
+              "girdi": "üç kuruşluk menfaat için dostunu sattı",
+              "hedef": "üç kuruşluk menfaat için dostunu sattı",
+              "ham": "3 kuruşluk menfaat için dostunu sattı",
+              "korumali": "3 kuruşluk menfaat için dostunu sattı",
+              "uyari": []
+            },
+            {
+              "no": 145,
+              "kategori": "negatif_karar",
+              "girdi": "komşu ellilik bir beyefendiydi",
+              "hedef": "komşu ellilik bir beyefendiydi",
+              "ham": "komşu 50'lik bir beyefendiydi",
+              "korumali": "komşu 50'lik bir beyefendiydi",
+              "uyari": []
+            },
+            {
+              "no": 154,
+              "kategori": "negatif_fiil",
+              "girdi": "asansöre bin dördüncü kata çık",
+              "hedef": "asansöre bin 4. kata çık",
+              "ham": "asansöre 1.004. kata çık",
+              "korumali": "asansöre 1.004. kata çık",
+              "uyari": []
+            }
+          ],
+          "seconds": 4.9
+        }
+      },
+      "kor_toplam_g4_c4": 317
+    }
+  },
+  "secilen_en_iyi_kor": "best"
+}

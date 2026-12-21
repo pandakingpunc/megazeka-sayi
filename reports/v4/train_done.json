@@ -1,0 +1,34 @@
+{
+  "status": "completed",
+  "state": {
+    "step": 18930,
+    "best_loss": 0.0013438378940000821,
+    "best_step": 18000,
+    "bad_evaluations": 1,
+    "elapsed_seconds": 9762.051999468,
+    "examples_processed": 605760
+  },
+  "config": {
+    "version": "v4",
+    "taban": "google/byt5-base",
+    "rank": 64,
+    "lora_alpha": 128,
+    "lora_dropout": 0.05,
+    "target_modules": "all-linear",
+    "epochs": 2.5,
+    "batch_size": 16,
+    "gradient_accumulation": 2,
+    "eval_batch_size": 64,
+    "learning_rate": 0.0004,
+    "lr_min_oran": 0.1,
+    "warmup_ratio": 0.03,
+    "weight_decay": 0.01,
+    "eval_every": 1000,
+    "patience": 6,
+    "seed": 4400,
+    "max_bytes": 192,
+    "steps": 18930,
+    "warmup_steps": 567
+  },
+  "gpu": "NVIDIA L4"
+}

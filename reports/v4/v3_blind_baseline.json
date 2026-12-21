@@ -1,0 +1,26 @@
+{
+  "gercek4": {
+    "esnek": 161,
+    "kati": 154,
+    "ornek": 169,
+    "esnek_pct": 95.27,
+    "neg": 153,
+    "yd": 6,
+    "yd_pct": 3.92,
+    "poz_dogru": 14,
+    "poz": 16,
+    "s": 21.9
+  },
+  "challenge4": {
+    "esnek": 133,
+    "kati": 133,
+    "ornek": 160,
+    "esnek_pct": 83.12,
+    "neg": 47,
+    "yd": 9,
+    "yd_pct": 19.15,
+    "poz_dogru": 95,
+    "poz": 113,
+    "s": 14.8
+  }
+}
