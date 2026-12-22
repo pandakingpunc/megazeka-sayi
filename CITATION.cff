@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "Megazeka-Sayı: Türkçe Ters Metin Normalleştirme (ITN)"
+message: "Bu yazılımı, modeli veya veri setini kullanırsanız lütfen aşağıdaki biçimde atıf yapın."
+type: software
+version: "4.0.0"
+date-released: "2026-12-22"
+license: MIT
+repository-code: "https://github.com/pandakingpunc/megazeka-sayi"
+url: "https://huggingface.co/pandakingpunc/megazeka-sayi-byt5-tr-itn"
+authors:
+  - family-names: "Karatüm"
+    given-names: "Mustafa"
+    orcid: "https://orcid.org/0009-0006-7053-2872"
+keywords:
+  - turkish
+  - inverse-text-normalization
+  - itn
+  - asr
+  - byt5
+  - lora
+  - gguf
+abstract: >
+  Megazeka-Sayı v4.0, ses tanıma (ASR) sistemlerinin Türkçe yazıyla verdiği sayıları TDK yazım
+  kurallarına uygun rakam biçimine çeviren ByT5-base + LoRA (r=64) tabanlı bir ters metin
+  normalleştirme modelidir. Kod MIT; v4.0 ağırlıkları, GGUF paketleri ve v4.0 veri seti
+  CC BY-NC-SA 4.0 lisanslıdır.

@@ -1,0 +1,23 @@
+{
+  "megazeka-sayi-v4-f16.gguf": {
+    "size_mb": 1163.5,
+    "sha256": "b2fda6214aa24b9b3684d059e00dea01900dcbccb8a15c87ae0ade9036a5d532",
+    "exact": 20,
+    "total": 20,
+    "mismatches": []
+  },
+  "megazeka-sayi-v4-q8_0.gguf": {
+    "size_mb": 618.3,
+    "sha256": "ab1fab9e6c2297961cb2d5609ba3321341c303b5b94f726a1723bdf4dcb911b7",
+    "exact": 20,
+    "total": 20,
+    "mismatches": []
+  },
+  "megazeka-sayi-v4-q4_k_m.gguf": {
+    "size_mb": 384.5,
+    "sha256": "cf1f2f6dca59cbf0d32017b848b7db9469584bedb498d677a1fe715b05f7e7b0",
+    "exact": 20,
+    "total": 20,
+    "mismatches": []
+  }
+}
